@@ -1,321 +1,8 @@
 {
   "source": "Crossref API",
-  "fetched_at": "2026-10-13T01:07:35.999533+00:00",
-  "count": 276,
+  "fetched_at": "2026-11-27T09:46:54.577857+00:00",
+  "count": 278,
   "papers": [
-    {
-      "title": "AI safety for everyone",
-      "authors": [
-        "Bálint Gyevnár",
-        "Atoosa Kasirzadeh"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01020-y",
-      "year": 2025,
-      "published": "2025-4-17",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Transforming machines capable of continuous 3D shape morphing and locking",
-      "authors": [
-        "Shiwei Xu",
-        "Xiaonan Hu",
-        "Ruoxi Yang",
-        "Chuanqi Zang",
-        "Lei Li",
-        "Yue Xiao",
-        "Wenbo Liu",
-        "Bocheng Tian",
-        "Wenbo Pang",
-        "Renheng Bo",
-        "Qing Liu",
-        "Youzhou Yang",
-        "Yuchen Lai",
-        "Jun Wu",
-        "Huichan Zhao",
-        "Li Wen",
-        "Yihui Zhang"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01028-4",
-      "year": 2025,
-      "published": "2025-4-18",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Sparse and transferable three-dimensional dynamic vascular reconstruction for instantaneous diagnosis",
-      "authors": [
-        "Yinheng Zhu",
-        "Yong Wang",
-        "Chunxia Di",
-        "Hanghang Liu",
-        "Fangzhou Liao",
-        "Shaohua Ma"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01025-7",
-      "year": 2025,
-      "published": "2025-4-21",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Personalized uncertainty quantification in artificial intelligence",
-      "authors": [
-        "Tapabrata Chakraborti",
-        "Christopher R. S. Banerji",
-        "Ariane Marandon",
-        "Vicky Hellon",
-        "Robin Mitra",
-        "Brieuc Lehmann",
-        "Leandra Bräuninger",
-        "Sarah McGough",
-        "Cagatay Turkay",
-        "Alejandro F. Frangi",
-        "Ginestra Bianconi",
-        "Weizi Li",
-        "Owen Rackham",
-        "Deepak Parashar",
-        "Chris Harbron",
-        "Ben MacArthur"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01024-8",
-      "year": 2025,
-      "published": "2025-4-23",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Optimal transport for generating transition states in chemical reactions",
-      "authors": [
-        "Chenru Duan",
-        "Guan-Horng Liu",
-        "Yuanqi Du",
-        "Tianrong Chen",
-        "Qiyuan Zhao",
-        "Haojun Jia",
-        "Carla P. Gomes",
-        "Evangelos A. Theodorou",
-        "Heather J. Kulik"
-      ],
-      "abstract": "Abstract Transition states (TSs) are transient structures that are key to understanding reaction mechanisms and designing catalysts but challenging to capture in experiments. Many optimization algorithms have been developed to search for TSs computationally. Yet, the cost of these algorithms driven by quantum chemistry methods (usually density functional theory) is still high, posing challenges for their applications in building large reaction networks for reaction exploration. Here we developed React-OT, an optimal transport approach for generating unique TS structures from reactants and products. React-OT generates highly accurate TS structures with a median structural root mean square deviation of 0.053 Å and median barrier height error of 1.06 kcal mol −1 requiring only 0.4 s per reaction. The root mean square deviation and barrier height error are further improved by roughly 25% through pretraining React-OT on a large reaction dataset obtained with a lower level of theory, GFN2-xTB. We envision that the remarkable accuracy and rapid inference of React-OT will be highly useful when integrated with the current high-throughput TS search workflow. This integration will facilitate the exploration of chemical reactions with unknown mechanisms.",
-      "url": "https://doi.org/10.1038/s42256-025-01010-0",
-      "year": 2025,
-      "published": "2025-4-23",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Robot planning with LLMs",
-      "authors": [],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01036-4",
-      "year": 2025,
-      "published": "2025-4-23",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Machine learning prediction of enzyme optimum pH",
-      "authors": [
-        "Japheth E. Gado",
-        "Matthew Knotts",
-        "Ada Y. Shaw",
-        "Debora Marks",
-        "Nicholas P. Gauthier",
-        "Chris Sander",
-        "Gregg T. Beckham"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01026-6",
-      "year": 2025,
-      "published": "2025-4-29",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Lossless data compression by large models",
-      "authors": [
-        "Ziguang Li",
-        "Chao Huang",
-        "Xuliang Wang",
-        "Haibo Hu",
-        "Cole Wyeth",
-        "Dongbo Bu",
-        "Quan Yu",
-        "Wen Gao",
-        "Xingwu Liu",
-        "Ming Li"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01033-7",
-      "year": 2025,
-      "published": "2025-5-1",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Generating 3D small binding molecules using shape-conditioned diffusion models with guidance",
-      "authors": [
-        "Ziqi Chen",
-        "Bo Peng",
-        "Tianhua Zhai",
-        "Daniel Adu-Ampratwum",
-        "Xia Ning"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01030-w",
-      "year": 2025,
-      "published": "2025-5-12",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Bridging chemistry and artificial intelligence by a reaction description language",
-      "authors": [
-        "Jiacheng Xiong",
-        "Wei Zhang",
-        "Yinquan Wang",
-        "Jiatao Huang",
-        "Yuqi Shi",
-        "Mingyan Xu",
-        "Manjia Li",
-        "Zunyun Fu",
-        "Xiangtai Kong",
-        "Yitian Wang",
-        "Zhaoping Xiong",
-        "Mingyue Zheng"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01032-8",
-      "year": 2025,
-      "published": "2025-5-13",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Back to recurrent processing at the crossroad of transformers and state-space models",
-      "authors": [
-        "Matteo Tiezzi",
-        "Michele Casoni",
-        "Alessandro Betti",
-        "Tommaso Guidi",
-        "Marco Gori",
-        "Stefano Melacci"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01034-6",
-      "year": 2025,
-      "published": "2025-5-15",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "A personalized time-resolved 3D mesh generative model for unveiling normal heart dynamics",
-      "authors": [
-        "Mengyun Qiao",
-        "Kathryn A. McGurk",
-        "Shuo Wang",
-        "Paul M. Matthews",
-        "Declan P. O’Regan",
-        "Wenjia Bai"
-      ],
-      "abstract": "Abstract Understanding the structure and motion of the heart is crucial for diagnosing and managing cardiovascular diseases, the leading cause of global death. There is wide variation in cardiac shape and motion patterns, influenced by demographic, anthropometric and disease factors. Unravelling normal patterns of shape and motion, and understanding how each individual deviates from the norm, would facilitate accurate diagnosis and personalized treatment strategies. Here, to this end, we developed a conditional generative model, MeshHeart, to learn the distribution of shape and motion patterns for the left and right ventricles of the heart. To model the high-dimensional spatio-temporal mesh data, MeshHeart uses a geometric encoder to represent cardiac meshes in a latent space and a temporal transformer to model the motion dynamics of latent representations. Based on MeshHeart, we investigate the latent space of 3D + t cardiac mesh sequences and propose a distance metric, latent delta, which quantifies the deviation of a real heart from its personalized normative pattern. Here, 3D + t refers to three-dimensional data evolving over time. In experiments using a large cardiac magnetic resonance image dataset of 38,309 participants from the UK Biobank, MeshHeart demonstrates high performance in cardiac mesh sequence reconstruction and generation. Latent space features are discriminative for cardiac disease classification, whereas latent delta exhibits strong correlations with clinical phenotypes in phenome-wide association studies.",
-      "url": "https://doi.org/10.1038/s42256-025-01035-5",
-      "year": 2025,
-      "published": "2025-5-19",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Compositional pretraining improves computational efficiency and matches animal behaviour on complex tasks",
-      "authors": [
-        "David Hocker",
-        "Christine M. Constantinople",
-        "Cristina Savin"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01029-3",
-      "year": 2025,
-      "published": "2025-5-19",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Localizing AI in the global south",
-      "authors": [],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01057-z",
-      "year": 2025,
-      "published": "2025-5-21",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Advancing molecular machine learning representations with stereoelectronics-infused molecular graphs",
-      "authors": [
-        "Daniil A. Boiko",
-        "Thiago Reschützegger",
-        "Benjamin Sanchez-Lengeling",
-        "Samuel M. Blau",
-        "Gabe Gomes"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01031-9",
-      "year": 2025,
-      "published": "2025-5-23",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
-    {
-      "title": "Firefighting robots should be made responsibly",
-      "authors": [
-        "Benjamin R. van Manen",
-        "Eduard Fosch-Villaronga",
-        "Merlijn Smits"
-      ],
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s42256-025-01037-3",
-      "year": 2025,
-      "published": "2025-5-23",
-      "venue": "Nature Machine Intelligence",
-      "source": "Crossref API",
-      "category": "",
-      "citation_count": 0
-    },
     {
       "title": "Unregulated emotional risks of AI wellness apps",
       "authors": [
@@ -5535,6 +5222,349 @@
       "url": "https://doi.org/10.1038/s42256-026-01315-8",
       "year": 2026,
       "published": "2026-10-7",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Large-scale iontronic skins with neural-hierarchical processing architecture",
+      "authors": [
+        "Zhibin Li",
+        "Bingxu Da",
+        "Junli Shi",
+        "Taihong Wang",
+        "Wenlong Si",
+        "Bowen Li",
+        "Hanxiang He",
+        "Zelong Liao",
+        "Tianyu Wu",
+        "Xudong Han",
+        "Longyi Bai",
+        "He Kong",
+        "Chaoyang Song",
+        "Chuan Fei Guo"
+      ],
+      "abstract": "Abstract The human skin gathers and encodes signals from over 200,000 mechanoreceptors, enabling high-spatiotemporal-resolution tactile perception and instant injury prevention. Existing skin-like sensor arrays often have limited sensor count and density, and they use a serial readout architecture that suffers from readout latency, signal crosstalk and bandwidth consumption as element density increases. Here we report a high-density (1,110 units cm ‒2 ) and large-scale (&gt;10,000 units) neural-hierarchical iontronic skin that mimics the hierarchical processing architecture of the human sensory system, which transmits interactive information in layers via signal encoding, convergence and cognitive modelling. Frequency-based position encoding of iontronic sensors enables parallel signal transmission with suppressed crosstalk and a rate of 100 frames per second, while backend convergent compression decreases bandwidth consumption by hundreds of times. We demonstrate that humanoid robots equipped with neural-hierarchical iontronic skins can perform challenging tasks, including fine tactile interactions that can resolve surface features of 300 µm, and the perception of nociceptive stimuli for self-protective responses. This technology provides a large-scale tactile system with high spatiotemporal resolution, paving the way for humanoid robots to approach human-level perception and manipulation.",
+      "url": "https://doi.org/10.1038/s42256-026-01325-6",
+      "year": 2026,
+      "published": "2026-10-16",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Reusability report: multi-sample omics network inference operates in distinct robustness regimes defined by prior knowledge and data availability",
+      "authors": [
+        "Xabier Martínez-de-Morentin",
+        "Sumeer A. Khan",
+        "Itziar Cenzano",
+        "Robert Lehmann",
+        "Alberto Maillo",
+        "Vincenzo Lagani",
+        "Jesper Tegner",
+        "David Gomez-Cabrero"
+      ],
+      "abstract": "Abstract Knowledge-constrained network inference enables the reconstruction of regulatory programmes from high-dimensional biological data, yet the conditions under which shared and context-specific structures can be reliably identified remain poorly understood. Pablo Rodriguez-Mier et al. recently introduced CORNETO, a framework for multi-sample constrained inference. Here we reproduce, evaluate and extend CORNETO in terms of robustness, identifiability and bias–variance trade-offs. Using dynamic haematopoiesis and stable cortical datasets, we systematically assess four network reconstruction paradigms while preserving the original method-specific evaluation procedures and benchmark definitions. We show that multi-sample inference generally improves robustness and reproducibility, although gains in predictive performance depend on biological context and the completeness of the prior network. To enhance stability, we introduce bootstrap aggregation and selective re-expansion strategies that improve consensus robustness and recovery while preserving context-specific signals without modifying the underlying optimization scheme or sacrificing generality. Across datasets and methods, our results reveal distinct inference regimes governed by sample availability, prior knowledge and regularization. Together, these findings position network reconstruction as a regime-dependent learning problem and provide practical principles for robust multi-sample biological network inference.",
+      "url": "https://doi.org/10.1038/s42256-026-01311-y",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Towards understanding and monitorability of reasoning LLMs",
+      "authors": [],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01333-6",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Lagrangian–Eulerian learning of flow field and trajectories with TrajectoryFlowNet",
+      "authors": [
+        "Jingdi Wan",
+        "Hongping Wang",
+        "Bo Liu",
+        "Xiaolei Yang",
+        "Xiaodong Hu",
+        "Shengze Cai",
+        "Guowei He",
+        "Yang Liu"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01316-7",
+      "year": 2026,
+      "published": "2026-10-20",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Agentic inequality",
+      "authors": [
+        "Matthew Sharp",
+        "Omer Bilgin",
+        "Iason Gabriel",
+        "Lewis Hammond"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01318-5",
+      "year": 2026,
+      "published": "2026-10-20",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Physics-informed machine learning: a hybrid lens for fluid dynamics",
+      "authors": [
+        "Kai Fukami",
+        "Romit Maulik"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01319-4",
+      "year": 2026,
+      "published": "2026-10-20",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Efficient equivariant framework for universal charge density prediction",
+      "authors": [
+        "Xiwen Li",
+        "Zaizhou Xin",
+        "Hongyu Yu",
+        "Yang Zhong",
+        "Liangliang Hong",
+        "Xingao Gong",
+        "Hongjun Xiang"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01326-5",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Guidelines for evaluating structure-based methods for protein–ligand binding prediction",
+      "authors": [
+        "Viet-Khoa Tran-Nguyen",
+        "Pedro J. Ballester"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01331-8",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "AI needs meaningful versioning",
+      "authors": [
+        "Vasilios Mavroudis",
+        "Dan Ristea",
+        "Lauritz Morlock",
+        "Carlos Mougan"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01323-8",
+      "year": 2026,
+      "published": "2026-11-2",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+      "authors": [
+        "Andrew Ly",
+        "Pulin Gong"
+      ],
+      "abstract": "Abstract Fundamental limits to predictability are central to our understanding of many physical and computational systems. In deep learning, training outcomes are often difficult to predict and reproduce even when extrinsic sources of randomness are controlled, yet the underlying mechanism remains unclear. Here we propose riddled basin geometry as a unifying dynamical systems mechanism: every initialization leading to one solution lies arbitrarily close to initializations leading to different solutions, forming a fat fractal with structure at arbitrarily fine scales. Using a minimal neural network model, we analytically establish the classical route to riddling and derive a near-zero uncertainty exponent: even sharp increases in initialization precision yield only marginal gains in outcome predictability. In deep networks, intertwined training destinations and near-zero parameter-space exponents provide robust signatures consistent with riddling across the tested architectures, optimizers and training protocols, offering a common dynamical account of otherwise disparate empirical observations. We further introduce functional uncertainty exponents, extending these diagnostics of scale-insensitive irreproducibility from parameter space to the learned functions themselves. Together, our results support riddled basin geometry as a candidate organizing principle for irreproducibility in deep learning, with practical implications for optimization and the reliable deployment of artificial intelligence.",
+      "url": "https://doi.org/10.1038/s42256-026-01336-3",
+      "year": 2026,
+      "published": "2026-11-5",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Towards ecologically meaningful foundation models",
+      "authors": [
+        "Ross J. Gardiner",
+        "Henry Cerbone",
+        "Hammed A. Akande",
+        "Carly H. Batist",
+        "Amber Cowans",
+        "Stella M. Felsinger",
+        "Premdeep S. Gill",
+        "Taniya Kapoor",
+        "Eliot T. Miller",
+        "Rodrigo Oyanedel",
+        "Steven Reece",
+        "Yan Ying Tan",
+        "Jonas Antony",
+        "Carlos Rodriguez-Pardo",
+        "Amy Hinsley",
+        "Micah Bowles",
+        "Sebastian A. Heilpern",
+        "Rachel H. Parkinson"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01317-6",
+      "year": 2026,
+      "published": "2026-11-6",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
+      "authors": [
+        "Till Richter",
+        "Eric Zimmermann",
+        "James Hall",
+        "Fabian J. Theis",
+        "Srivatsan Raghavan",
+        "Peter S. Winter",
+        "Ava P. Amini",
+        "Lorin Crawford"
+      ],
+      "abstract": "Abstract Integrating measurements across modalities and scales into unified quantitative frameworks of cellular function is a central goal in computational biology. Although powerful unimodal foundation models exist, the scarcity of large-scale paired data limits joint multimodal training. This constraint favours compositional foundation models, which fuse frozen unimodal experts through a learned interface. However, it remains unclear when such fusion provides task-relevant information beyond the strongest unimodal representation rather than merely aggregating redundant signal. Here we introduce Synergistic Information Score, a metric grounded in partial information decomposition that quantifies information gain arising only from cross-modal interactions. Extending theory from self-supervised learning, we show that standard alignment-based objectives with frozen encoders collapse to detect linear redundancies, which constrains their ability to capture nonlinear synergistic states. This distinction is especially important for tasks that connect tissue morphology with gene expression. Benchmarking ten fusion methods on spatial transcriptomics datasets, we demonstrate that tasks dominated by linear redundancies are well served by unimodal baselines, whereas complex niche definitions benefit from synergy-aware integration. Finally, we perform a scaling analysis and show that fine-tuning a dominant unimodal expert is the most sample-efficient strategy for standard tasks. Together, these results suggest that progress in multimodal modelling of cellular state requires shifting from alignment-based objectives to synergy-driven integration that exploits complementary cross-modal signal.",
+      "url": "https://doi.org/10.1038/s42256-026-01328-3",
+      "year": 2026,
+      "published": "2026-11-9",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Tensegrity continuum robots enable task-adaptive morphologies for cooperative behaviours",
+      "authors": [
+        "Mahmud Hasan Saikot",
+        "Sydney Spiegel",
+        "Sudheera Akalanka Kariyawasam",
+        "Andrew Stefka",
+        "Josh Chrisler",
+        "Jianguo Zhao"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01335-4",
+      "year": 2026,
+      "published": "2026-11-11",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Interpretable distance-resolved graph learning for cancer gene priority screening",
+      "authors": [
+        "Chenhao Wang",
+        "Shidong Xu",
+        "Li Tang",
+        "Gang Luo",
+        "Yongchang Zhang",
+        "Min Li"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01327-4",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "When AI-assisted criticism scales, peer review needs an obligation threshold",
+      "authors": [
+        "Yiteng Sun",
+        "Fan Li",
+        "Ching-Hung Lee",
+        "Chun-Hsien Chen"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01349-y",
+      "year": 2026,
+      "published": "2026-11-18",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Enabling lab autonomy with reward functions and executable workflows",
+      "authors": [
+        "Sergei V. Kalinin",
+        "Boris N. Slautin",
+        "Yu Liu",
+        "Elham Foadian",
+        "Gerd Duscher",
+        "Mahshid Ahmadi",
+        "Timur Bazhirov"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s42256-026-01339-0",
+      "year": 2026,
+      "published": "2026-11-20",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "A measurement noise scaling law for cellular representation learning",
+      "authors": [
+        "Gokul Gowri",
+        "Igor Sadalski",
+        "Dan Raviv",
+        "Peng Yin",
+        "Jonathan Rosenfeld",
+        "Allon Klein"
+      ],
+      "abstract": "Abstract Large genomic and imaging datasets can be used to train models that learn meaningful representations of cellular systems. Across domains, model performance improves predictably with dataset size and compute budget, providing a basis for allocating data and computation. Scientific data, however, are also limited by noise arising from factors such as molecular undersampling, sequencing errors and image resolution. Here we introduce mutual information with auxiliary signals as a metric of representation model performance and study its scaling with noise. By fitting more than 2,000 representation learning models across three data modalities (gene expression, sequence and image data), we show that noise defines a distinct axis along which performance improves. Noise scaling follows a logarithmic law. We derive the law from a model of noise propagation, and use it to define noise sensitivity and model capacity as benchmarking metrics. We show that protein-sequence representations tolerate error rates in modern sequencing data, whereas single-cell transcriptomic models remain noise limited at current measurement signal-to-noise ratio levels. Within transcriptomic cell-state representation learning models, we find that transformer-based models are more noise robust but less performant than variational autoencoders. Noise scaling metrics may support future model evaluation and experimental design.",
+      "url": "https://doi.org/10.1038/s42256-026-01332-7",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": "Nature Machine Intelligence",
+      "source": "Crossref API",
+      "category": "",
+      "citation_count": 0
+    },
+    {
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+      "authors": [
+        "Junwu Chen",
+        "Jeff Guo",
+        "Edvin Fako",
+        "Philippe Schwaller"
+      ],
+      "abstract": "Abstract Diffusion models promise to accelerate materials design by directly generating novel structures with desired properties, but existing approaches such as conditional generation typically require expensive and substantial labelled data (&gt;10,000) and lack adaptability. Here we present MatInvent, a general and efficient reinforcement learning workflow that optimizes diffusion models for goal-directed crystal generation. By formulating equivariant denoising as a multistep decision-making problem, MatInvent leverages policy gradient with reward-weighted Kullback–Leibler regularization, including experience replay and diversity filters to enhance optimization efficiency and sample diversity. For single-objective designs, MatInvent rapidly converges to target values within 60 iterations (~1,000 property evaluations) across electronic, magnetic, mechanical, thermal and physicochemical properties. Furthermore, MatInvent achieves robust optimization in design tasks with multiple conflicting properties, successfully proposing low-supply-chain-risk magnets and high- κ dielectrics. Compared with state-of-the-art methods, MatInvent exhibits comparable or superior generation performance under specified property constraints while markedly reducing the demand for property computation. Compatible with diverse diffusion model architectures and property constraints, MatInvent could offer broad applicability in materials discovery.",
+      "url": "https://doi.org/10.1038/s42256-026-01334-5",
+      "year": 2026,
+      "published": "2026-11-26",
       "venue": "Nature Machine Intelligence",
       "source": "Crossref API",
       "category": "",

@@ -1,5 +1,23 @@
 [
   {
+    "title": "LLM-QUBO: An End-to-End Framework for Automated QUBO Transformation from Natural Language Problem Descriptions",
+    "authors": [
+      "Huixiang Zhang",
+      "Mahzabeen Emu",
+      "Salimur Choudhury"
+    ],
+    "abstract": "Quantum annealing offers a promising paradigm for solving NP-hard combinatorial optimization problems, but its practical application is severely hindered by two challenges: the complex, manual process of translating problem descriptions into the requisite Quadratic Unconstrained Binary Optimization (QUBO) format and the scalability limitations of current quantum hardware. To address these obstacles, we propose a novel end-to-end framework, LLM-QUBO, that automates this entire formulation-to-solution pipeline. Our system leverages a Large Language Model (LLM) to parse natural language, automatically generating a structured mathematical representation. To overcome hardware limitations, we integrate a hybrid quantum-classical Benders' decomposition method. This approach partitions the problem, compiling the combinatorial complex master problem into a compact QUBO format, while delegating linearly structured sub-problems to classical solvers. The correctness of the generated QUBO and the scalability of the hybrid approach are validated using classical solvers, establishing a robust performance baseline and demonstrating the framework's readiness for quantum hardware. Our primary contribution is a synergistic computing paradigm that bridges classical AI and quantum computing, addressing key challenges in the practical application of optimization problem. This automated workflow significantly reduces the barrier to entry, providing a viable pathway to transform quantum devices into accessible accelerators for large-scale, real-world optimization challenges.",
+    "url": "http://arxiv.org/abs/2509.00099v1",
+    "year": 2025,
+    "venue": "agent_and_harness",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": true,
+    "is_co": true,
+    "citation_count": 7,
+    "s2_venue": "AAAI Fall Symposia"
+  },
+  {
     "title": "Stable Voting and the Splitting of Cycles",
     "authors": [
       "Wesley H. Holliday",
@@ -55,8 +73,29 @@
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 0,
+    "citation_count": 1,
     "s2_venue": "AAAI Conference on Artificial Intelligence"
+  },
+  {
+    "title": "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks",
+    "authors": [
+      "Yan Lin",
+      "Jilin Hu",
+      "Shengnan Guo",
+      "Christian S. Jensen",
+      "Youfang Lin",
+      "Huaiyu Wan"
+    ],
+    "abstract": "Microscopic road-network weights represent fine-grained, time-varying traffic conditions obtained from individual vehicles. An example is travel speeds associated with road segments as vehicles traverse them. These weights support tasks including traffic microsimulation and vehicle routing with reliability guarantees. We study the problem of time-varying microscopic weight completion. During a time slot, the available weights typically cover only some road segments. Weight completion recovers distributions for the weights of every road segment at the current time slot. This problem involves two challenges: (i) contending with two layers of sparsity, where weights are missing at both the network layer (many road segments lack weights) and the segment layer (a segment may have insufficient weights to enable accurate distribution estimation); and (ii) achieving a weight distribution representation that is closed-form and can capture complex conditions flexibly, including heavy tails and multiple clusters. To address these challenges, we propose DiSGMM that combines sparsity-aware embeddings with spatiotemporal modeling to leverage sparse known weights alongside learned segment properties and long-range correlations for distribution estimation. DiSGMM represents distributions of microscopic weights as learnable Gaussian mixture models, providing closed-form distributions capable of capturing complex conditions flexibly. Experiments on two real-world datasets show that DiSGMM can outperform state-of-the-art methods.",
+    "url": "http://arxiv.org/abs/2603.29837v1",
+    "year": 2026,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 0,
+    "s2_venue": "IJCAI/ECAI"
   },
   {
     "title": "Linear Ordering Problem: Time for a Change",
@@ -92,51 +131,25 @@
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 148,
+    "citation_count": 152,
     "s2_venue": "Neural Information Processing Systems"
   },
   {
-    "title": "Learning for routing: A guided review of recent developments and future directions",
+    "title": "Online combinatorial optimization with stochastic decision sets and adversarial losses",
     "authors": [
-      "Fangting Zhou",
-      "Attila Lischka",
-      "Balazs Kulcsar",
-      "Jiaming Wu",
-      "Morteza Haghir Chehreghani",
-      "Gilbert Laporte"
+      "Gergely Neu",
+      "Michal Valko"
     ],
-    "abstract": "This paper reviews the current progress in applying machine learning (ML) tools to solve NP-hard combinatorial optimization problems, with a focus on routing problems such as the traveling salesman problem (TSP) and the vehicle routing problem (VRP). Due to the inherent complexity of these problems, exact algorithms often require excessive computational time to find optimal solutions, while heuristics can only provide approximate solutions without guaranteeing optimality. With the recent success of machine learning models, there is a growing trend in proposing and implementing diverse ML techniques to enhance the resolution of these challenging routing problems. We propose a taxonomy categorizing ML-based routing methods into construction-based and improvement-based approaches, highlighting their applicability to various problem characteristics. This review aims to integrate traditional OR methods with state-of-the-art ML techniques, providing a structured framework to guide future research and address emerging VRP variants.",
-    "url": "http://arxiv.org/abs/2507.00218v1",
-    "year": 2025,
+    "abstract": "Most work on sequential learning assumes a fixed set of actions that are available all the time. However, in practice, actions can consist of picking subsets of readings from sensors that may break from time to time, road segments that can be blocked or goods that are out of stock. In this paper we study learning algorithms that are able to deal with stochastic availability of such unreliable composite actions. We propose and analyze algorithms based on the Follow-The-Perturbed-Leader prediction method for several learning settings differing in the feedback provided to the learner. Our algorithms rely on a novel loss estimation technique that we call Counting Asleep Times. We deliver regret bounds for our algorithms for the previously studied full information and (semi-)bandit settings, as well as a natural middle point between the two that we call the restricted information setting. A special consequence of our results is a significant improvement of the best known performance guarantees achieved by an efficient algorithm for the sleeping bandit problem with stochastic availability. Finally, we evaluate our algorithms empirically and show their improvement over the known approaches.",
+    "url": "http://arxiv.org/abs/2604.25269v1",
+    "year": 2026,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 30,
-    "s2_venue": "Transportation Research Part E: Logistics and Transportation Review"
-  },
-  {
-    "title": "Generalizable Heuristic Generation Through LLMs with Meta-Optimization",
-    "authors": [
-      "Yiding Shi",
-      "Jianan Zhou",
-      "Wen Song",
-      "Jieyi Bi",
-      "Yaoxin Wu",
-      "Zhiguang Cao",
-      "Jie Zhang"
-    ],
-    "abstract": "Heuristic design with large language models (LLMs) has emerged as a promising approach for tackling combinatorial optimization problems (COPs). However, existing approaches often rely on manually predefined evolutionary computation (EC) heuristic-optimizers and single-task training schemes, which may constrain the exploration of diverse heuristic algorithms and hinder the generalization of the resulting heuristics. To address these issues, we propose Meta-Optimization of Heuristics (MoH), a novel framework that operates at the optimizer level, discovering effective heuristic-optimizers through the principle of meta-learning. Specifically, MoH leverages LLMs to iteratively refine a meta-optimizer that autonomously constructs diverse heuristic-optimizers through (self-)invocation, thereby eliminating the reliance on a predefined EC heuristic-optimizer. These constructed heuristic-optimizers subsequently evolve heuristics for downstream tasks, enabling broader heuristic exploration. Moreover, MoH employs a multi-task training scheme to promote its generalization capability. Experiments on classic COPs demonstrate that MoH constructs an effective and interpretable meta-optimizer, achieving state-of-the-art performance across various downstream tasks, particularly in cross-size settings. Our code is available at: https://github.com/yiding-s/MoH.",
-    "url": "http://arxiv.org/abs/2505.20881v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 16,
-    "s2_venue": ""
+    "citation_count": 41,
+    "s2_venue": "Neural Information Processing Systems"
   },
   {
     "title": "URS: A Unified Neural Routing Solver for Cross-Problem Zero-Shot Generalization",
@@ -157,27 +170,8 @@
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 14,
+    "citation_count": 16,
     "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Rethinking Neural Combinatorial Optimization for Vehicle Routing Problems with Different Constraint Tightness Degrees",
-    "authors": [
-      "Fu Luo",
-      "Yaoxin Wu",
-      "Zhi Zheng",
-      "Zhenkun Wang"
-    ],
-    "abstract": "Recent neural combinatorial optimization (NCO) methods have shown promising problem-solving ability without requiring domain-specific expertise. Most existing NCO methods use training and testing data with a fixed constraint value and lack research on the effect of constraint tightness on the performance of NCO methods. This paper takes the capacity-constrained vehicle routing problem (CVRP) as an example to empirically analyze the NCO performance under different tightness degrees of the capacity constraint. Our analysis reveals that existing NCO methods overfit the capacity constraint, and they can only perform satisfactorily on a small range of the constraint values but poorly on other values. To tackle this drawback of existing NCO methods, we develop an efficient training scheme that explicitly considers varying degrees of constraint tightness and proposes a multi-expert module to learn a generally adaptable solving strategy. Experimental results show that the proposed method can effectively overcome the overfitting issue, demonstrating superior performances on the CVRP and CVRP with time windows (CVRPTW) with various constraint tightness degrees.",
-    "url": "http://arxiv.org/abs/2505.24627v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 12,
-    "s2_venue": "Neural Information Processing Systems"
   },
   {
     "title": "EFormer: An Effective Edge-based Transformer for Vehicle Routing Problems",
@@ -197,7 +191,7 @@
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 10,
+    "citation_count": 13,
     "s2_venue": "International Joint Conference on Artificial Intelligence"
   },
   {
@@ -219,49 +213,41 @@
     "s2_venue": "Computers & industrial engineering"
   },
   {
-    "title": "QAOA Parameter Transferability for Maximum Independent Set using Graph Attention Networks",
+    "title": "Learning to Segment for Vehicle Routing Problems",
     "authors": [
-      "Hanjing Xu",
-      "Xiaoyuan Liu",
-      "Alex Pothen",
-      "Ilya Safro"
+      "Wenbin Ouyang",
+      "Sirui Li",
+      "Yining Ma",
+      "Cathy Wu"
     ],
-    "abstract": "The quantum approximate optimization algorithm (QAOA) is one of the promising variational approaches of quantum computing to solve combinatorial optimization problems. In QAOA, variational parameters need to be optimized by solving a series of nonlinear, nonconvex optimization programs. In this work, we propose a QAOA parameter transfer scheme using Graph Attention Networks (GAT) to solve Maximum Independent Set (MIS) problems. We prepare optimized parameters for graphs of 12 and 14 vertices and use GATs to transfer their parameters to larger graphs. Additionally, we design a hybrid distributed resource-aware algorithm for MIS (HyDRA-MIS), which decomposes large problems into smaller ones that can fit onto noisy intermediate-scale quantum (NISQ) computers. We integrate our GAT-based parameter transfer approach to HyDRA-MIS and demonstrate competitive results compared to KaMIS, a state-of-the-art classical MIS solver, on graphs with several thousands vertices.",
-    "url": "http://arxiv.org/abs/2504.21135v1",
+    "abstract": "Iterative heuristics are widely recognized as state-of-the-art for Vehicle Routing Problems (VRPs). In this work, we exploit a critical observation: a large portion of the solution remains stable, i.e., unchanged across search iterations, causing redundant computations, especially for large-scale VRPs with long subtours. To address this, we pioneer the formal study of the First-Segment-Then-Aggregate (FSTA) decomposition technique to accelerate iterative solvers. FSTA preserves stable solution segments during the search, aggregates nodes within each segment into fixed hypernodes, and focuses the search only on unstable portions. Yet, a key challenge lies in identifying which segments should be aggregated. To this end, we introduce Learning-to-Segment (L2Seg), a novel neural framework to intelligently differentiate potentially stable and unstable portions for FSTA decomposition. We present three L2Seg variants: non-autoregressive (globally comprehensive but locally indiscriminate), autoregressive (locally refined but globally deficient), and their synergy. Empirical results on CVRP and VRPTW show that L2Seg accelerates state-of-the-art solvers by 2x to 7x. We further provide in-depth analysis showing why synergy achieves the best performance. Notably, L2Seg is compatible with traditional, learning-based, and hybrid solvers, while supporting various VRPs.",
+    "url": "http://arxiv.org/abs/2507.01037v2",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 9,
-    "s2_venue": "IEEE Conference on High Performance Extreme Computing"
+    "citation_count": 8,
+    "s2_venue": "International Conference on Learning Representations"
   },
   {
-    "title": "ORGEval: Graph-Theoretic Evaluation of LLMs in Optimization Modeling",
+    "title": "A Branch-and-Price Algorithm for Fast and Equitable Last-Mile Relief Aid Distribution",
     "authors": [
-      "Zhuohan Wang",
-      "Ziwei Zhu",
-      "Ziniu Li",
-      "Congliang Chen",
-      "Yizhou Han",
-      "Yufeng Lin",
-      "Zhihang Lin",
-      "Angyang Gu",
-      "Xinglin Hu",
-      "Ruoyu Sun",
-      "Tian Ding"
+      "Mahdi Mostajabdaveh",
+      "F. Sibel Salman",
+      "Walter J. Gutjahr"
     ],
-    "abstract": "Formulating optimization problems for industrial applications demands significant manual effort and domain expertise. While Large Language Models (LLMs) show promise in automating this process, evaluating their performance remains difficult due to the absence of robust metrics. Existing solver-based approaches often face inconsistency, infeasibility issues, and high computational costs. To address these issues, we propose ORGEval, a graph-theoretic evaluation framework for assessing LLMs' capabilities in formulating linear and mixed-integer linear programs. ORGEval represents optimization models as graphs, reducing equivalence detection to graph isomorphism testing. We identify and prove a sufficient condition, when the tested graphs are symmetric decomposable (SD), under which the Weisfeiler-Lehman (WL) test is guaranteed to correctly detect isomorphism. Building on this, ORGEval integrates a tailored variant of the WL-test with an SD detection algorithm to evaluate model equivalence. By focusing on structural equivalence rather than instance-level configurations, ORGEval is robust to numerical variations. Experimental results show that our method can successfully detect model equivalence and produce 100\\% consistent results across random parameter configurations, while significantly outperforming solver-based methods in runtime, especially on difficult problems. Leveraging ORGEval, we construct the Bench4Opt dataset and benchmark state-of-the-art LLMs on optimization modeling. Our results reveal that although optimization modeling remains challenging for all LLMs, DeepSeek-V3 and Claude-Opus-4 achieve the highest accuracies under direct prompting, outperforming even leading reasoning models.",
-    "url": "http://arxiv.org/abs/2510.27610v1",
+    "abstract": "The distribution of relief supplies to shelters is a critical aspect of post-disaster humanitarian logistics. In major disasters, prepositioned supplies often fall short of meeting all demands. We address the problem of planning vehicle routes from a distribution center to shelters while allocating limited relief supplies. To balance efficiency and equity, we formulate a bi-objective problem: minimizing a Gini-index-based measure of inequity in unsatisfied demand for fair distribution and minimizing total travel time for timely delivery. We propose a Mixed Integer Programming (MIP) model and use the $ε$-constraint method to handle the bi-objective nature. By deriving mathematical properties of the optimal solution, we introduce valid inequalities and design an algorithm for optimal delivery allocations given feasible vehicle routes. A branch-and-price (B&P) algorithm is developed to solve the problem efficiently. Computational tests on realistic datasets from a past earthquake in Van, Turkey, and predicted data for Istanbul's Kartal region show that the B&P algorithm significantly outperforms commercial MIP solvers. Our bi-objective approach reduces aid distribution inequity by 34% without compromising efficiency. Results indicate that when time constraints are very loose or tight, lexicographic optimization prioritizing demand coverage over fairness is effective. For moderately restrictive time constraints, a balanced approach is essential to avoid inequitable outcomes.",
+    "url": "http://arxiv.org/abs/2512.19882v1",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 9,
-    "s2_venue": "arXiv.org"
+    "citation_count": 8,
+    "s2_venue": "European Journal of Operational Research"
   },
   {
     "title": "Survey on Neural Routing Solvers",
@@ -289,124 +275,6 @@
     "s2_venue": "arXiv.org"
   },
   {
-    "title": "SVRPBench: A Realistic Benchmark for Stochastic Vehicle Routing Problem",
-    "authors": [
-      "Ahmed Heakl",
-      "Yahia Salaheldin Shaaban",
-      "Martin Takac",
-      "Salem Lahlou",
-      "Zangir Iklassov"
-    ],
-    "abstract": "Robust routing under uncertainty is central to real-world logistics, yet most benchmarks assume static, idealized settings. We present SVRPBench, the first open benchmark to capture high-fidelity stochastic dynamics in vehicle routing at urban scale. Spanning more than 500 instances with up to 1000 customers, it simulates realistic delivery conditions: time-dependent congestion, log-normal delays, probabilistic accidents, and empirically grounded time windows for residential and commercial clients. Our pipeline generates diverse, constraint-rich scenarios, including multi-depot and multi-vehicle setups. Benchmarking reveals that state-of-the-art RL solvers like POMO and AM degrade by over 20% under distributional shift, while classical and metaheuristic methods remain robust. To enable reproducible research, we release the dataset and evaluation suite. SVRPBench challenges the community to design solvers that generalize beyond synthetic assumptions and adapt to real-world uncertainty.",
-    "url": "http://arxiv.org/abs/2505.21887v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 7,
-    "s2_venue": "Neural Information Processing Systems"
-  },
-  {
-    "title": "Learning to Segment for Vehicle Routing Problems",
-    "authors": [
-      "Wenbin Ouyang",
-      "Sirui Li",
-      "Yining Ma",
-      "Cathy Wu"
-    ],
-    "abstract": "Iterative heuristics are widely recognized as state-of-the-art for Vehicle Routing Problems (VRPs). In this work, we exploit a critical observation: a large portion of the solution remains stable, i.e., unchanged across search iterations, causing redundant computations, especially for large-scale VRPs with long subtours. To address this, we pioneer the formal study of the First-Segment-Then-Aggregate (FSTA) decomposition technique to accelerate iterative solvers. FSTA preserves stable solution segments during the search, aggregates nodes within each segment into fixed hypernodes, and focuses the search only on unstable portions. Yet, a key challenge lies in identifying which segments should be aggregated. To this end, we introduce Learning-to-Segment (L2Seg), a novel neural framework to intelligently differentiate potentially stable and unstable portions for FSTA decomposition. We present three L2Seg variants: non-autoregressive (globally comprehensive but locally indiscriminate), autoregressive (locally refined but globally deficient), and their synergy. Empirical results on CVRP and VRPTW show that L2Seg accelerates state-of-the-art solvers by 2x to 7x. We further provide in-depth analysis showing why synergy achieves the best performance. Notably, L2Seg is compatible with traditional, learning-based, and hybrid solvers, while supporting various VRPs.",
-    "url": "http://arxiv.org/abs/2507.01037v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 7,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "A Branch-and-Price Algorithm for Fast and Equitable Last-Mile Relief Aid Distribution",
-    "authors": [
-      "Mahdi Mostajabdaveh",
-      "F. Sibel Salman",
-      "Walter J. Gutjahr"
-    ],
-    "abstract": "The distribution of relief supplies to shelters is a critical aspect of post-disaster humanitarian logistics. In major disasters, prepositioned supplies often fall short of meeting all demands. We address the problem of planning vehicle routes from a distribution center to shelters while allocating limited relief supplies. To balance efficiency and equity, we formulate a bi-objective problem: minimizing a Gini-index-based measure of inequity in unsatisfied demand for fair distribution and minimizing total travel time for timely delivery. We propose a Mixed Integer Programming (MIP) model and use the $ε$-constraint method to handle the bi-objective nature. By deriving mathematical properties of the optimal solution, we introduce valid inequalities and design an algorithm for optimal delivery allocations given feasible vehicle routes. A branch-and-price (B&P) algorithm is developed to solve the problem efficiently. Computational tests on realistic datasets from a past earthquake in Van, Turkey, and predicted data for Istanbul's Kartal region show that the B&P algorithm significantly outperforms commercial MIP solvers. Our bi-objective approach reduces aid distribution inequity by 34% without compromising efficiency. Results indicate that when time constraints are very loose or tight, lexicographic optimization prioritizing demand coverage over fairness is effective. For moderately restrictive time constraints, a balanced approach is essential to avoid inequitable outcomes.",
-    "url": "http://arxiv.org/abs/2512.19882v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 5,
-    "s2_venue": "European Journal of Operational Research"
-  },
-  {
-    "title": "Learning to Search for Vehicle Routing with Multiple Time Windows",
-    "authors": [
-      "Kuan Xu",
-      "Zhiguang Cao",
-      "Chenlong Zheng",
-      "Linong Liu"
-    ],
-    "abstract": "In this study, we propose a reinforcement learning-based adaptive variable neighborhood search (RL-AVNS) method designed for effectively solving the Vehicle Routing Problem with Multiple Time Windows (VRPMTW). Unlike traditional adaptive approaches that rely solely on historical operator performance, our method integrates a reinforcement learning framework to dynamically select neighborhood operators based on real-time solution states and learned experience. We introduce a fitness metric that quantifies customers' temporal flexibility to improve the shaking phase, and employ a transformer-based neural policy network to intelligently guide operator selection during the local search. Extensive computational experiments are conducted on realistic scenarios derived from the replenishment of unmanned vending machines, characterized by multiple clustered replenishment windows. Results demonstrate that RL-AVNS significantly outperforms traditional variable neighborhood search (VNS), adaptive VNS (AVNS), and state-of-the-art learning-based heuristics, achieving substantial improvements in solution quality and computational efficiency across various instance scales and time window complexities. Particularly notable is the algorithm's capability to generalize effectively to problem instances not encountered during training, underscoring its practical utility for complex logistics scenarios.",
-    "url": "http://arxiv.org/abs/2505.23098v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 4,
-    "s2_venue": "Computers & industrial engineering"
-  },
-  {
-    "title": "Efficient Neural Combinatorial Optimization Solver for the Min-max Heterogeneous Capacitated Vehicle Routing Problem",
-    "authors": [
-      "Xuan Wu",
-      "Di Wang",
-      "Chunguo Wu",
-      "Kaifang Qi",
-      "Chunyan Miao",
-      "Yubin Xiao",
-      "Jian Zhang",
-      "You Zhou"
-    ],
-    "abstract": "Numerous Neural Combinatorial Optimization (NCO) solvers have been proposed to address Vehicle Routing Problems (VRPs). However, most of these solvers focus exclusively on single-vehicle VRP variants, overlooking the more realistic min-max Heterogeneous Capacitated Vehicle Routing Problem (MMHCVRP), which involves multiple vehicles. Existing MMHCVRP solvers typically select a vehicle and its next node to visit at each decoding step, but often make myopic decoding decisions and overlook key properties of MMHCVRP, including local topological relationships, vehicle permutation invariance, and node symmetry, resulting in suboptimal performance. To better address these limitations, we propose ECHO, an efficient NCO solver. First, ECHO exploits the proposed dual-modality node encoder to capture local topological relationships among nodes. Subsequently, to mitigate myopic decisions, ECHO employs the proposed Parameter-Free Cross-Attention mechanism to prioritize the vehicle selected in the preceding decoding step. Finally, leveraging vehicle permutation invariance and node symmetry, we introduce a tailored data augment strategy for MMHCVRP to stabilize the Reinforcement Learning training process. To assess the performance of ECHO, we conduct extensive experiments. The experimental results demonstrate that ECHO outperforms state-of-the-art NCO solvers across varying numbers of vehicles and nodes, and exhibits well-performing generalization across both scales and distribution patterns. Finally, ablation studies validate the effectiveness of all proposed methods.",
-    "url": "http://arxiv.org/abs/2507.21386v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 4,
-    "s2_venue": "Expert systems with applications"
-  },
-  {
-    "title": "Comparative Analysis of Ant Colony Optimization and Google OR-Tools for Solving the Open Capacitated Vehicle Routing Problem in Logistics",
-    "authors": [
-      "Assem Omar",
-      "Youssef Omar",
-      "Marwa Solayman",
-      "Hesham Mansour"
-    ],
-    "abstract": "In modern logistics management systems, route planning requires high efficiency. The Open Capacitated Vehicle Routing Problem (OCVRP) deals with finding optimal delivery routes for a fleet of vehicles serving geographically distributed customers, without requiring the vehicles to return to the depot after deliveries. The present study is comparative in nature and speaks of two algorithms for OCVRP solution: Ant Colony Optimization (ACO), a nature-inspired metaheuristic; and Google OR-Tools, an industry-standard toolkit for optimization. Both implementations were developed in Python and using a custom dataset. Performance appraisal was based on routing efficiency, computation time, and scalability. The results show that ACO allows flexibility in routing parameters while OR-Tools runs much faster with more consistency and requires less input. This could help choose among routing strategies for scalable real-time logistics systems.",
-    "url": "http://arxiv.org/abs/2509.26216v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 4,
-    "s2_venue": "Internet, Multimedia Systems and Applications"
-  },
-  {
     "title": "Geometric Algorithms for Neural Combinatorial Optimization with Constraints",
     "authors": [
       "Nikolaos Karalias",
@@ -425,58 +293,77 @@
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 4,
+    "citation_count": 6,
     "s2_venue": "Neural Information Processing Systems"
   },
   {
-    "title": "QAOA-PCA: Enhancing Efficiency in the Quantum Approximate Optimization Algorithm via Principal Component Analysis",
+    "title": "Comparative Analysis of Ant Colony Optimization and Google OR-Tools for Solving the Open Capacitated Vehicle Routing Problem in Logistics",
     "authors": [
-      "Owain Parry",
-      "Phil McMinn"
+      "Assem Omar",
+      "Youssef Omar",
+      "Marwa Solayman",
+      "Hesham Mansour"
     ],
-    "abstract": "The Quantum Approximate Optimization Algorithm (QAOA) is a promising variational algorithm for solving combinatorial optimization problems on near-term devices. However, as the number of layers in a QAOA circuit increases, which is correlated with the quality of the solution, the number of parameters to optimize grows linearly. This results in more iterations required by the classical optimizer, which results in an increasing computational burden as more circuit executions are needed. To mitigate this issue, we introduce QAOA-PCA, a novel reparameterization technique that employs Principal Component Analysis (PCA) to reduce the dimensionality of the QAOA parameter space. By extracting principal components from optimized parameters of smaller problem instances, QAOA-PCA facilitates efficient optimization with fewer parameters on larger instances. Our empirical evaluation on the prominent MaxCut problem demonstrates that QAOA-PCA consistently requires fewer iterations than standard QAOA, achieving substantial efficiency gains. While this comes at the cost of a slight reduction in approximation ratio compared to QAOA with the same number of layers, QAOA-PCA almost always outperforms standard QAOA when matched by parameter count. QAOA-PCA strikes a favorable balance between efficiency and performance, reducing optimization overhead without significantly compromising solution quality.",
-    "url": "http://arxiv.org/abs/2504.16755v1",
+    "abstract": "In modern logistics management systems, route planning requires high efficiency. The Open Capacitated Vehicle Routing Problem (OCVRP) deals with finding optimal delivery routes for a fleet of vehicles serving geographically distributed customers, without requiring the vehicles to return to the depot after deliveries. The present study is comparative in nature and speaks of two algorithms for OCVRP solution: Ant Colony Optimization (ACO), a nature-inspired metaheuristic; and Google OR-Tools, an industry-standard toolkit for optimization. Both implementations were developed in Python and using a custom dataset. Performance appraisal was based on routing efficiency, computation time, and scalability. The results show that ACO allows flexibility in routing parameters while OR-Tools runs much faster with more consistency and requires less input. This could help choose among routing strategies for scalable real-time logistics systems.",
+    "url": "http://arxiv.org/abs/2509.26216v1",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 3,
-    "s2_venue": "EASE Companion"
+    "citation_count": 5,
+    "s2_venue": "Internet, Multimedia Systems and Applications"
   },
   {
-    "title": "Hexcute: A Compiler Framework for Automating Layout Synthesis in GPU Programs",
+    "title": "Experience-Guided Reflective Co-Evolution of Prompts and Heuristics for Automatic Algorithm Design",
     "authors": [
-      "Xiao Zhang",
-      "Yaoyao Ding",
-      "Bolin Sun",
-      "Yang Hu",
-      "Tatiana Shpeisman",
-      "Gennady Pekhimenko"
+      "Yihong Liu",
+      "Junyi Li",
+      "Wayne Xin Zhao",
+      "Hongyu Lu",
+      "Ji-Rong Wen"
     ],
-    "abstract": "Efficient GPU programming is crucial for achieving high performance in deep learning (DL) applications. The performance of GPU programs depends on how data is parallelized across threads and arranged within memory subsystems. The mapping functions describing tensors on GPUs are known as \\emph{tensor layouts}. Low-level programming frameworks, such as CUTLASS and Hidet, provide expressive layout abstractions but often require \\emph{considerable programming effort} to manually specify optimal layouts. High-level GPU programming languages, such as Triton, rely on compiler heuristics to generate dataflow, layouts, and pipelining strategies in GPU programs. However, the heuristics for dataflow and pipelining strategies are not generalizable to complex operators. To balance expressiveness and programmability, we propose Hexcute, a compiler framework that automates layout synthesis while providing explicit control over dataflow and pipelining. Hexcute formalizes layout synthesis as a constraint programming problem and solves it with a type-inference-based algorithm. This approach enables systematic exploration of optimal layouts and instructions. Our evaluation shows that Hexcute matches the performance of libraries like cuBLAS and FlashAttention on GEMM, Attention, and their variants, while reducing the amount of code by 1.27$\\times$-7.94$\\times$ compared to CUTLASS. For mixed-type mixture-of-experts (MoE) operators, Hexcute achieves an average speedup of 6.46$\\times$ over Triton. In the end-to-end evaluations of vLLM, Hexcute delivers up to 2.60$\\times$ speedup on DeepSeek-R1-AWQ and 2.04$\\times$ on a Mamba-based model.",
-    "url": "http://arxiv.org/abs/2504.16214v3",
+    "abstract": "Combinatorial optimization problems are traditionally tackled with handcrafted heuristic algorithms, which demand extensive domain expertise and significant implementation effort. Recent progress has highlighted the potential of automatic heuristics design powered by large language models (LLMs), enabling the automatic generation and refinement of heuristics. These approaches typically maintain a population of heuristics and employ LLMs as mutation operators to evolve them across generations. While effective, such methods often risk stagnating in local optima. To address this issue, we propose the Experience-Guided Reflective Co-Evolution of Prompt and Heuristics (EvoPH) for automatic algorithm design, a novel framework that integrates the island migration model with the elites selection algorithm to simulate diverse heuristics populations. In EvoPH, prompts are co-evolved with heuristic algorithms, guided by performance feedback. We evaluate our framework on two problems, i.e., Traveling Salesman Problem and Bin Packing Problem. Experimental results demonstrate that EvoPH achieves the lowest relative error against optimal solutions across both datasets, advancing the field of automatic algorithm design with LLMs.",
+    "url": "http://arxiv.org/abs/2509.24509v2",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 3,
-    "s2_venue": "IEEE/ACM International Symposium on Code Generation and Optimization"
+    "citation_count": 5,
+    "s2_venue": "arXiv.org"
   },
   {
-    "title": "Interpretable Time Series Autoregression for Periodicity Quantification",
+    "title": "Batched First-Order Methods for Parallel LP Solving in MIP",
     "authors": [
-      "Xinyu Chen",
-      "Vassilis Digalakis",
-      "Lijun Ding",
-      "Dingyi Zhuang",
-      "Jinhua Zhao"
+      "Nicolas Blin",
+      "Stefano Gualandi",
+      "Christopher Maes",
+      "Andrea Lodi",
+      "Bartolomeo Stellato"
     ],
-    "abstract": "Time series autoregression (AR) is a classical tool for modeling auto-correlations and periodic structures in real-world systems. We revisit this model from an interpretable machine learning perspective by introducing sparse autoregression (SAR), where $\\ell_0$-norm constraints are used to isolate dominant periodicities. We formulate exact mixed-integer optimization (MIO) approaches for both stationary and non-stationary settings and introduce two scalable extensions: a decision variable pruning (DVP) strategy for temporally-varying SAR (TV-SAR), and a two-stage optimization scheme for spatially- and temporally-varying SAR (STV-SAR). These models enable scalable inference on real-world spatiotemporal datasets. We validate our framework on large-scale mobility and climate time series. On NYC ridesharing data, TV-SAR reveals interpretable daily and weekly cycles as well as long-term shifts due to COVID-19. On climate datasets, STV-SAR uncovers the evolving spatial structure of temperature and precipitation seasonality across four decades in North America and detects global sea surface temperature dynamics, including El Niño. Together, our results demonstrate the interpretability, flexibility, and scalability of sparse autoregression for periodicity quantification in complex time series.",
-    "url": "http://arxiv.org/abs/2506.22895v2",
+    "abstract": "We present a batched first-order method for solving multiple linear programs in parallel on GPUs. Our approach extends the primal-dual hybrid gradient algorithm to efficiently solve batches of related linear programming problems that arise in mixed-integer programming techniques such as strong branching and bound tightening. By leveraging matrix-matrix operations instead of repeated matrix-vector operations, we obtain significant computational advantages on GPU architectures. We demonstrate the effectiveness of our approach on various case studies and identify the problem sizes where first-order methods outperform traditional simplex-based solvers depending on the computational environment one can use. This is a significant step for the design and development of integer programming algorithms tightly exploiting GPU capabilities where we argue that some specific operations should be allocated to GPUs and performed in full instead of using light-weight heuristic approaches on CPUs.",
+    "url": "http://arxiv.org/abs/2601.21990v1",
+    "year": 2026,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 5,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Speeding up Local Optimization in Vehicle Routing with Tensor-based GPU Acceleration",
+    "authors": [
+      "Zhenyu Lei",
+      "Jin-Kao Hao",
+      "Qinghua Wu"
+    ],
+    "abstract": "Local search plays a central role in many effective heuristic algorithms for the vehicle routing problem (VRP) and its variants. However, neighborhood exploration is known to be computationally expensive and time consuming, especially for large instances or problems with complex constraints. In this study, we explore a promising direction to address this challenge by introducing an original tensor-based GPU acceleration method designed to speed up the commonly used local search operators in vehicle routing. By using an attribute-based representation, the method offers broad extensibility, making it applicable to different VRP variants. Its low-coupling architecture, with intensive computations completely offloaded to the GPU, ensures seamless integration in various local search-based algorithms and frameworks, leading to significant improvements in computational efficiency and potentially improved solution quality. Through comparative experiments on benchmark instances of three routing problems, we demonstrate the substantial computational advantages of the proposed approach over traditional CPU-based implementations. We also provide a detailed analysis of the strengths and limitations of the method, providing valuable insights into its performance characteristics and identifying potential bottlenecks in practical applications. These findings contribute to a better understanding and suggest directions for future improvements.",
+    "url": "http://arxiv.org/abs/2506.17357v2",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
@@ -485,6 +372,106 @@
     "is_co": true,
     "citation_count": 3,
     "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "ASP-FZN: A Translation-based Constraint Answer Set Solver",
+    "authors": [
+      "Thomas Eiter",
+      "Tobias Geibinger",
+      "Tobias Kaminski",
+      "Nysret Musliu",
+      "Johannes Oetsch"
+    ],
+    "abstract": "We present the solver asp-fzn for Constraint Answer Set Programming (CASP), which extends ASP with linear constraints. Our approach is based on translating CASP programs into the solver-independent FlatZinc language that supports several Constraint Programming and Integer Programming backend solvers. Our solver supports a rich language of linear constraints, including some common global constraints. As for evaluation, we show that asp-fzn is competitive with state-of-the-art ASP solvers on benchmarks taken from past ASP competitions. Furthermore, we evaluate it on several CASP problems from the literature and compare its performance with clingcon, which is a prominent CASP solver that supports most of the asp-fzn language. The performance of asp-fzn is very promising as it is already competitive on plain ASP and even outperforms clingcon on some CASP benchmarks.",
+    "url": "http://arxiv.org/abs/2507.22774v3",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 3,
+    "s2_venue": "Theory and Practice of Logic Programming"
+  },
+  {
+    "title": "Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming",
+    "authors": [
+      "Jiajun Li",
+      "Yixuan Li",
+      "Ran Hou",
+      "Yu Ding",
+      "Shisi Guan",
+      "Jiahui Duan",
+      "Xiongwei Han",
+      "Tao Zhong",
+      "Vincent Chau",
+      "Weiwei Wu",
+      "Wanyuan Wang"
+    ],
+    "abstract": "Model reduction, which aims to learn a simpler model of the original mixed integer linear programming (MILP), can solve large-scale MILP problems much faster. Most existing model reduction methods are based on variable reduction, which predicts a solution value for a subset of variables. From a dual perspective, constraint reduction that transforms a subset of inequality constraints into equalities can also reduce the complexity of MILP, but has been largely ignored. Therefore, this paper proposes a novel constraint-based model reduction approach for the MILP. Constraint-based MILP reduction has two challenges: 1) which inequality constraints are critical such that reducing them can accelerate MILP solving while preserving feasibility, and 2) how to predict these critical constraints efficiently. To identify critical constraints, we first label these tight-constraints at the optimal solution as potential critical constraints and design a heuristic rule to select a subset of critical tight-constraints. To learn the critical tight-constraints, we propose a multi-modal representation technique that leverages information from both instance-level and abstract-level MILP formulations. The experimental results show that, compared to the state-of-the-art methods, our method improves the quality of the solution by over 50\\% and reduces the computation time by 17.47\\%.",
+    "url": "http://arxiv.org/abs/2508.18742v3",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 3,
+    "s2_venue": "International Conference on Learning Representations"
+  },
+  {
+    "title": "SPL-LNS: Sampling-Enhanced Large Neighborhood Search for Solving Integer Linear Programs",
+    "authors": [
+      "Shengyu Feng",
+      "Zhiqing Sun",
+      "Yiming Yang"
+    ],
+    "abstract": "Large Neighborhood Search (LNS) is a common heuristic in combinatorial optimization that iteratively searches over a large neighborhood of the current solution for a better one. Recently, neural network-based LNS solvers have achieved great success in solving Integer Linear Programs (ILPs) by learning to greedily predict the locally optimal solution for the next neighborhood proposal. However, this greedy approach raises two key concerns: (1) to what extent this greedy proposal suffers from local optima, and (2) how can we effectively improve its sample efficiency in the long run. To address these questions, this paper first formulates LNS as a stochastic process, and then introduces SPL-LNS, a sampling-enhanced neural LNS solver that leverages locally-informed proposals to escape local optima. We also develop a novel hindsight relabeling method to efficiently train SPL-LNS on self-generated data. Experimental results demonstrate that SPL-LNS substantially surpasses prior neural LNS solvers for various ILP problems of different sizes.",
+    "url": "http://arxiv.org/abs/2508.16171v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 3,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Machine Learning Algorithms for Improving Black Box Optimization Solvers",
+    "authors": [
+      "Morteza Kimiaei",
+      "Vyacheslav Kungurtsev"
+    ],
+    "abstract": "Black-box optimization (BBO) addresses problems where objectives are accessible only through costly queries without gradients or explicit structure. Classical derivative-free methods---line search, direct search, and model-based solvers such as Bayesian optimization---form the backbone of BBO, yet often struggle in high-dimensional, noisy, or mixed-integer settings. Recent advances use machine learning (ML) and reinforcement learning (RL) to enhance BBO: ML provides expressive surrogates, adaptive updates, meta-learning-based algorithm selection, and generative models, while the RL--BBO interface includes dynamic operator configuration, robust policy search, and meta-optimization across tasks. This paper surveys these developments, covering representative algorithms such as the modular model-based optimization framework (mlrMBO), zeroth-order adaptive momentum methods (ZO-AdaMM), automated BBO (ABBO), distributed block-wise optimization (DiBB), partition-based Bayesian optimization (SPBOpt), the transformer-based optimizer (B2Opt), diffusion-model-based BBO, surrogate-assisted RL for differential evolution (Surr-RLDE), robust BBO (RBO), coordinate-ascent MORE with step size adaptation (CAS-MORE), log-barrier stochastic gradient descent (LB-SGD), policy improvement with black-box (PIBB), and offline Q-learning with Mamba backbones (Q-Mamba). We further review benchmark efforts such as the NeurIPS 2020 BBO Challenge and the MetaBox framework. A controlled numerical study further confirms that ML-based candidate screening can improve the evaluation-budget performance of direct search and differential evolution, while the benefit remains solver-dependent.",
+    "url": "http://arxiv.org/abs/2509.25592v2",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 3,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Machine Learning Guided Optimal Transmission Switching to Mitigate Wildfire Ignition Risk",
+    "authors": [
+      "Weimin Huang",
+      "Ryan Piansky",
+      "Bistra Dilkina",
+      "Daniel K. Molzahn"
+    ],
+    "abstract": "To mitigate acute wildfire ignition risks, utilities de-energize power lines in high-risk areas. The Optimal Power Shutoff (OPS) problem optimizes line energization statuses to manage wildfire ignition risks through de-energizations while reducing load shedding. OPS problems are computationally challenging Mixed-Integer Linear Programs (MILPs) that must be solved rapidly and frequently in operational settings. For a particular power system, OPS instances share a common structure with varying parameters related to wildfire risks, loads, and renewable generation. This motivates the use of Machine Learning (ML) for solving OPS problems by exploiting shared patterns across instances. In this paper, we develop an ML-guided framework that quickly produces high-quality de-energization decisions by extending existing ML-guided MILP solution methods while integrating domain knowledge on the number of energized and de-energized lines. Results on a large-scale realistic California-based synthetic test system show that the proposed ML-guided method produces high-quality solutions faster than traditional optimization methods.",
+    "url": "http://arxiv.org/abs/2510.25147v3",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 3,
+    "s2_venue": "Electric power systems research"
   },
   {
     "title": "Probing Neural Combinatorial Optimization Models",
@@ -506,78 +493,45 @@
     "s2_venue": "Neural Information Processing Systems"
   },
   {
-    "title": "Thinking Out of the Box: Hybrid SAT Solving by Unconstrained Continuous Optimization",
+    "title": "Latent Spherical Flow Policy for Reinforcement Learning with Combinatorial Actions",
     "authors": [
-      "Zhiwei Zhang",
-      "Samy Wu Fung",
-      "Anastasios Kyrillidis",
-      "Stanley Osher",
-      "Moshe Y. Vardi"
+      "Lingkai Kong",
+      "Anagha Satish",
+      "Hezi Jiang",
+      "Akseli Kangaslahti",
+      "Andrew Ma",
+      "Wenbo Chen",
+      "Mingxiao Song",
+      "Lily Xu",
+      "Milind Tambe"
     ],
-    "abstract": "The Boolean satisfiability (SAT) problem lies at the core of many applications in combinatorial optimization, software verification, cryptography, and machine learning. While state-of-the-art solvers have demonstrated high efficiency in handling conjunctive normal form (CNF) formulas, numerous applications require non-CNF (hybrid) constraints, such as XOR, cardinality, and Not-All-Equal constraints. Recent work leverages polynomial representations to represent such hybrid constraints, but it relies on box constraints that can limit the use of powerful unconstrained optimizers. In this paper, we propose unconstrained continuous optimization formulations for hybrid SAT solving by penalty terms. We provide theoretical insights into when these penalty terms are necessary and demonstrate empirically that unconstrained optimizers (e.g., Adam) can enhance SAT solving on hybrid benchmarks. Our results highlight the potential of combining continuous optimization and machine-learning-based methods for effective hybrid SAT solving.",
-    "url": "http://arxiv.org/abs/2506.00674v1",
-    "year": 2025,
+    "abstract": "Reinforcement learning (RL) with combinatorial action spaces remains challenging because feasible action sets are exponentially large and governed by complex feasibility constraints, making direct policy parameterization impractical. Existing approaches embed task-specific value functions into constrained optimization programs or learn deterministic structured policies, sacrificing generality and policy expressiveness. We propose a solver-induced \\emph{latent spherical flow policy} that brings the expressiveness of modern generative policies to combinatorial RL while guaranteeing feasibility by design. Our method, LSFlow, learns a \\emph{stochastic} policy in a compact continuous latent space via spherical flow matching, and delegates feasibility to a combinatorial optimization solver that maps each latent sample to a valid structured action. To improve efficiency, we train the value network directly in the latent space, avoiding repeated solver calls during policy optimization. To address the piecewise-constant and discontinuous value landscape induced by solver-based action selection, we introduce a smoothed Bellman operator that yields stable, well-defined learning targets. Empirically, our approach outperforms state-of-the-art baselines by an average of 20.6\\% across a range of challenging combinatorial RL tasks.",
+    "url": "http://arxiv.org/abs/2601.22211v2",
+    "year": 2026,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 2,
+    "citation_count": 3,
     "s2_venue": "arXiv.org"
   },
   {
-    "title": "Are Your Generated Instances Truly Useful? GenBench-MILP: A Benchmark Suite for MILP Instance Generation",
+    "title": "Unsupervised Diffusion Solver for Combinatorial Optimization via Combinatorial Adjoint Matching",
     "authors": [
-      "Yidong Luo",
-      "Chenguang Wang",
-      "Dong Li",
-      "Tianshu Yu"
+      "Shengyu Feng",
+      "Tarun Suresh",
+      "Yiming Yang"
     ],
-    "abstract": "The proliferation of machine learning-based methods for Mixed-Integer Linear Programming (MILP) instance generation has surged, driven by the need for diverse training datasets. However, a critical question remains: Are these generated instances truly useful and realistic? Current evaluation protocols often rely on superficial structural metrics or simple solvability checks, which frequently fail to capture the true computational complexity of real-world problems. To bridge this gap, we introduce GenBench-MILP, a comprehensive benchmark suite designed for the standardized and objective evaluation of MILP generators. Our framework assesses instance quality across four key dimensions: mathematical validity, structural similarity, computational hardness, and utility in downstream tasks. A distinctive innovation of GenBench-MILP is the analysis of solver-internal features -- including root node gaps, heuristic success rates, and cut plane usage. By treating the solver's dynamic behavior as an expert assessment, we reveal nuanced computational discrepancies that static graph features miss. Our experiments on instance generative models demonstrate that instances with high structural similarity scores can still exhibit drastically divergent solver interactions and difficulty levels. By providing this multifaceted evaluation toolkit, GenBench-MILP aims to facilitate rigorous comparisons and guide the development of high-fidelity instance generators.",
-    "url": "http://arxiv.org/abs/2505.24779v4",
-    "year": 2025,
+    "abstract": "Diffusion-based neural solvers have shown strong promise for combinatorial optimization (CO), but existing methods typically rely on supervised training with large collections of near-optimal solutions. In this work, we extend adjoint-based trajectory optimization methods to discrete combinatorial domains. We formulate diffusion-based CO as a stochastic control problem over Continuous-Time Markov Chains and introduce discrete adjoint dynamics for propagating optimization signals through discrete generative trajectories. Building on this formulation, we propose Combinatorial Adjoint Matching (CAM), an unsupervised training framework for discrete diffusion solvers with structured and low-variance trajectory-level optimization signals. Empirically, CAM consistently outperforms existing unsupervised diffusion baselines and achieves performance competitive with strong supervised diffusion solvers and even traditional solvers across diverse combinatorial optimization problems. Our code is available at https://github.com/Shengyu-Feng/CAM.",
+    "url": "http://arxiv.org/abs/2605.30920v2",
+    "year": 2026,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
     "is_agent": false,
     "is_co": true,
-    "citation_count": 2,
-    "s2_venue": ""
-  },
-  {
-    "title": "OTPTO: Joint Product Selection and Inventory Optimization in Fresh E-commerce Front-End Warehouses",
-    "authors": [
-      "Zheming Zhang",
-      "Yan Jiang",
-      "Qingshan Li",
-      "Ai Han"
-    ],
-    "abstract": "In China's competitive fresh e-commerce market, optimizing operational strategies, especially inventory management in front-end warehouses, is key to enhance customer satisfaction and to gain a competitive edge. Front-end warehouses are placed in residential areas to ensure the timely delivery of fresh goods and are usually in small size. This brings the challenge of deciding which goods to stock and in what quantities, taking into account capacity constraints. To address this issue, traditional predict-then-optimize (PTO) methods that predict sales and then decide on inventory often don't align prediction with inventory goals, as well as fail to prioritize consumer satisfaction. This paper proposes a multi-task Optimize-then-Predict-then-Optimize (OTPTO) approach that jointly optimizes product selection and inventory management, aiming to increase consumer satisfaction by maximizing the full order fulfillment rate. Our method employs a 0-1 mixed integer programming model OM1 to determine historically optimal inventory levels, and then uses a product selection model PM1 and the stocking model PM2 for prediction. The combined results are further refined through a post-processing algorithm OM2. Experimental results from JD.com's 7Fresh platform demonstrate the robustness and significant advantages of our OTPTO method. Compared to the PTO approach, our OTPTO method substantially enhances the full order fulfillment rate by 4.34% (a relative increase of 7.05%) and narrows the gap to the optimal full order fulfillment rate by 5.27%. These findings substantiate the efficacy of the OTPTO method in managing inventory at front-end warehouses of fresh e-commerce platforms and provide valuable insights for future research in this domain.",
-    "url": "http://arxiv.org/abs/2505.23421v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Efficient Optimization Accelerator Framework for Multistate Ising Problems",
-    "authors": [
-      "Chirag Garg",
-      "Sayeef Salahuddin"
-    ],
-    "abstract": "Ising Machines are emerging hardware architectures that efficiently solve NP-Hard combinatorial optimization problems. Generally, combinatorial problems are transformed into quadratic unconstrained binary optimization (QUBO) form, but this transformation often complicates the solution landscape, degrading performance, especially for multi-state problems. To address this challenge, we model spin interactions as generalized boolean logic function to significantly reduce the exploration space. We demonstrate the effectiveness of our approach on graph coloring problem using probabilistic Ising solvers, achieving similar accuracy compared to state-of-the-art heuristics and machine learning algorithms. It also shows significant improvement over state-of-the-art QUBO-based Ising solvers, including probabilistic Ising and simulated bifurcation machines. We also design 1024-neuron all-to-all connected probabilistic Ising accelerator on FPGA with the proposed approach that shows ~10000x performance acceleration compared to GPU-based Tabucol heuristics and reducing physical neurons by 1.5-4x over baseline Ising frameworks. Thus, this work establishes superior efficiency, scalability and solution quality for multi-state optimization problems.",
-    "url": "http://arxiv.org/abs/2505.20250v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
+    "citation_count": 3,
     "s2_venue": "arXiv.org"
   },
   {
@@ -603,62 +557,6 @@
     "s2_venue": "arXiv.org"
   },
   {
-    "title": "Speeding up Local Optimization in Vehicle Routing with Tensor-based GPU Acceleration",
-    "authors": [
-      "Zhenyu Lei",
-      "Jin-Kao Hao",
-      "Qinghua Wu"
-    ],
-    "abstract": "Local search plays a central role in many effective heuristic algorithms for the vehicle routing problem (VRP) and its variants. However, neighborhood exploration is known to be computationally expensive and time consuming, especially for large instances or problems with complex constraints. In this study, we explore a promising direction to address this challenge by introducing an original tensor-based GPU acceleration method designed to speed up the commonly used local search operators in vehicle routing. By using an attribute-based representation, the method offers broad extensibility, making it applicable to different VRP variants. Its low-coupling architecture, with intensive computations completely offloaded to the GPU, ensures seamless integration in various local search-based algorithms and frameworks, leading to significant improvements in computational efficiency and potentially improved solution quality. Through comparative experiments on benchmark instances of three routing problems, we demonstrate the substantial computational advantages of the proposed approach over traditional CPU-based implementations. We also provide a detailed analysis of the strengths and limitations of the method, providing valuable insights into its performance characteristics and identifying potential bottlenecks in practical applications. These findings contribute to a better understanding and suggest directions for future improvements.",
-    "url": "http://arxiv.org/abs/2506.17357v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "ASP-FZN: A Translation-based Constraint Answer Set Solver",
-    "authors": [
-      "Thomas Eiter",
-      "Tobias Geibinger",
-      "Tobias Kaminski",
-      "Nysret Musliu",
-      "Johannes Oetsch"
-    ],
-    "abstract": "We present the solver asp-fzn for Constraint Answer Set Programming (CASP), which extends ASP with linear constraints. Our approach is based on translating CASP programs into the solver-independent FlatZinc language that supports several Constraint Programming and Integer Programming backend solvers. Our solver supports a rich language of linear constraints, including some common global constraints. As for evaluation, we show that asp-fzn is competitive with state-of-the-art ASP solvers on benchmarks taken from past ASP competitions. Furthermore, we evaluate it on several CASP problems from the literature and compare its performance with clingcon, which is a prominent CASP solver that supports most of the asp-fzn language. The performance of asp-fzn is very promising as it is already competitive on plain ASP and even outperforms clingcon on some CASP benchmarks.",
-    "url": "http://arxiv.org/abs/2507.22774v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "Theory and Practice of Logic Programming"
-  },
-  {
-    "title": "Pareto-NRPA: A Novel Monte-Carlo Search Algorithm for Multi-Objective Optimization",
-    "authors": [
-      "Noé Lallouet",
-      "Tristan Cazenave",
-      "Cyrille Enderli"
-    ],
-    "abstract": "We introduce Pareto-NRPA, a new Monte-Carlo algorithm designed for multi-objective optimization problems over discrete search spaces. Extending the Nested Rollout Policy Adaptation (NRPA) algorithm originally formulated for single-objective problems, Pareto-NRPA generalizes the nested search and policy update mechanism to multi-objective optimization. The algorithm uses a set of policies to concurrently explore different regions of the solution space and maintains non-dominated fronts at each level of search. Policy adaptation is performed with respect to the diversity and isolation of sequences within the Pareto front. We benchmark Pareto-NRPA on two classes of problems: a novel bi-objective variant of the Traveling Salesman Problem with Time Windows problem (MO-TSPTW), and a neural architecture search task on well-known benchmarks. Results demonstrate that Pareto-NRPA achieves competitive performance against state-of-the-art multi-objective algorithms, both in terms of convergence and diversity of solutions. Particularly, Pareto-NRPA strongly outperforms state-of-the-art evolutionary multi-objective algorithms on constrained search spaces. To our knowledge, this work constitutes the first adaptation of NRPA to the multi-objective setting.",
-    "url": "http://arxiv.org/abs/2507.19109v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "European Conference on Artificial Intelligence"
-  },
-  {
     "title": "FORGE: Foundational Optimization Representations from Graph Embeddings",
     "authors": [
       "Zohair Shafi",
@@ -676,86 +574,6 @@
     "s2_venue": "Trans. Mach. Learn. Res."
   },
   {
-    "title": "Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming",
-    "authors": [
-      "Jiajun Li",
-      "Yixuan Li",
-      "Ran Hou",
-      "Yu Ding",
-      "Shisi Guan",
-      "Jiahui Duan",
-      "Xiongwei Han",
-      "Tao Zhong",
-      "Vincent Chau",
-      "Weiwei Wu",
-      "Wanyuan Wang"
-    ],
-    "abstract": "Model reduction, which aims to learn a simpler model of the original mixed integer linear programming (MILP), can solve large-scale MILP problems much faster. Most existing model reduction methods are based on variable reduction, which predicts a solution value for a subset of variables. From a dual perspective, constraint reduction that transforms a subset of inequality constraints into equalities can also reduce the complexity of MILP, but has been largely ignored. Therefore, this paper proposes a novel constraint-based model reduction approach for the MILP. Constraint-based MILP reduction has two challenges: 1) which inequality constraints are critical such that reducing them can accelerate MILP solving while preserving feasibility, and 2) how to predict these critical constraints efficiently. To identify critical constraints, we first label these tight-constraints at the optimal solution as potential critical constraints and design a heuristic rule to select a subset of critical tight-constraints. To learn the critical tight-constraints, we propose a multi-modal representation technique that leverages information from both instance-level and abstract-level MILP formulations. The experimental results show that, compared to the state-of-the-art methods, our method improves the quality of the solution by over 50\\% and reduces the computation time by 17.47\\%.",
-    "url": "http://arxiv.org/abs/2508.18742v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "SPL-LNS: Sampling-Enhanced Large Neighborhood Search for Solving Integer Linear Programs",
-    "authors": [
-      "Shengyu Feng",
-      "Zhiqing Sun",
-      "Yiming Yang"
-    ],
-    "abstract": "Large Neighborhood Search (LNS) is a common heuristic in combinatorial optimization that iteratively searches over a large neighborhood of the current solution for a better one. Recently, neural network-based LNS solvers have achieved great success in solving Integer Linear Programs (ILPs) by learning to greedily predict the locally optimal solution for the next neighborhood proposal. However, this greedy approach raises two key concerns: (1) to what extent this greedy proposal suffers from local optima, and (2) how can we effectively improve its sample efficiency in the long run. To address these questions, this paper first formulates LNS as a stochastic process, and then introduces SPL-LNS, a sampling-enhanced neural LNS solver that leverages locally-informed proposals to escape local optima. We also develop a novel hindsight relabeling method to efficiently train SPL-LNS on self-generated data. Experimental results demonstrate that SPL-LNS substantially surpasses prior neural LNS solvers for various ILP problems of different sizes.",
-    "url": "http://arxiv.org/abs/2508.16171v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Machine Learning Algorithms for Improving Black Box Optimization Solvers",
-    "authors": [
-      "Morteza Kimiaei",
-      "Vyacheslav Kungurtsev"
-    ],
-    "abstract": "Black-box optimization (BBO) addresses problems where objectives are accessible only through costly queries without gradients or explicit structure. Classical derivative-free methods -- line search, direct search, and model-based solvers such as Bayesian optimization -- form the backbone of BBO, yet often struggle in high-dimensional, noisy, or mixed-integer settings. Recent advances use machine learning (ML) and reinforcement learning (RL) to enhance BBO: ML provides expressive surrogates, adaptive updates, meta-learning portfolios, and generative models, while RL enables dynamic operator configuration, robustness, and meta-optimization across tasks. This paper surveys these developments, covering representative algorithms such as NNs with the modular model-based optimization framework (mlrMBO), zeroth-order adaptive momentum methods (ZO-AdaMM), automated BBO (ABBO), distributed block-wise optimization (DiBB), partition-based Bayesian optimization (SPBOpt), the transformer-based optimizer (B2Opt), diffusion-model-based BBO, surrogate-assisted RL for differential evolution (Surr-RLDE), robust BBO (RBO), coordinate-ascent model-based optimization with relative entropy (CAS-MORE), log-barrier stochastic gradient descent (LB-SGD), policy improvement with black-box (PIBB), and offline Q-learning with Mamba backbones (Q-Mamba). We also review benchmark efforts such as the NeurIPS 2020 BBO Challenge and the MetaBox framework. Overall, we highlight how ML and RL transform classical inexact solvers into more scalable, robust, and adaptive frameworks for real-world optimization.",
-    "url": "http://arxiv.org/abs/2509.25592v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Machine Learning Guided Optimal Transmission Switching to Mitigate Wildfire Ignition Risk",
-    "authors": [
-      "Weimin Huang",
-      "Ryan Piansky",
-      "Bistra Dilkina",
-      "Daniel K. Molzahn"
-    ],
-    "abstract": "To mitigate acute wildfire ignition risks, utilities de-energize power lines in high-risk areas. The Optimal Power Shutoff (OPS) problem optimizes line energization statuses to manage wildfire ignition risks through de-energizations while reducing load shedding. OPS problems are computationally challenging Mixed-Integer Linear Programs (MILPs) that must be solved rapidly and frequently in operational settings. For a particular power system, OPS instances share a common structure with varying parameters related to wildfire risks, loads, and renewable generation. This motivates the use of Machine Learning (ML) for solving OPS problems by exploiting shared patterns across instances. In this paper, we develop an ML-guided framework that quickly produces high-quality de-energization decisions by extending existing ML-guided MILP solution methods while integrating domain knowledge on the number of energized and de-energized lines. Results on a large-scale realistic California-based synthetic test system show that the proposed ML-guided method produces high-quality solutions faster than traditional optimization methods.",
-    "url": "http://arxiv.org/abs/2510.25147v3",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "Electric power systems research"
-  },
-  {
     "title": "Adaptive Forests For Classification",
     "authors": [
       "Dimitris Bertsimas",
@@ -764,6 +582,65 @@
     "abstract": "Random Forests (RF) and Extreme Gradient Boosting (XGBoost) are two of the most widely used and highly performing classification and regression models. They aggregate equally weighted CART trees, generated randomly in RF or sequentially in XGBoost. In this paper, we propose Adaptive Forests (AF), a novel approach that adaptively selects the weights of the underlying CART models. AF combines (a) the Optimal Predictive-Policy Trees (OP2T) framework to prescribe tailored, input-dependent unequal weights to trees and (b) Mixed Integer Optimization (MIO) to refine weight candidates dynamically, enhancing overall performance. We demonstrate that AF consistently outperforms RF, XGBoost, and other weighted RF in binary and multi-class classification problems over 20+ real-world datasets.",
     "url": "http://arxiv.org/abs/2510.22991v1",
     "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 2,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Joint Score-Threshold Optimization for Interpretable Risk Assessment",
+    "authors": [
+      "Fardin Ganjkhanloo",
+      "Emmett Springer",
+      "Erik H. Hoyer",
+      "Daniel L. Young",
+      "Kimia Ghobadi"
+    ],
+    "abstract": "Risk assessment tools in healthcare commonly employ point-based scoring systems that map patients to ordinal risk categories via thresholds. While electronic health record (EHR) data presents opportunities for data-driven optimization of these tools, two fundamental challenges impede standard supervised learning: (1) labels are often available only for extreme risk categories due to intervention-censored outcomes, and (2) misclassification cost is asymmetric and increases with ordinal distance. We propose a mixed-integer programming (MIP) framework that jointly optimizes scoring weights and category thresholds in the face of these challenges. Our approach prevents label-scarce category collapse via threshold constraints, and utilizes an asymmetric, distance-aware objective. The MIP framework supports governance constraints, including sign restrictions, sparsity, and minimal modifications to incumbent tools, ensuring practical deployability in clinical workflows. We further develop a continuous relaxation of the MIP problem to provide warm-start solutions for more efficient MIP optimization. We apply the proposed score optimization framework to a case study of inpatient falls risk assessment using the Johns Hopkins Fall Risk Assessment Tool.",
+    "url": "http://arxiv.org/abs/2510.21934v3",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 2,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "iScheduler: Reinforcement Learning-Driven Continual Optimization for Large-Scale Resource Investment Problems",
+    "authors": [
+      "Yi-Xiang Hu",
+      "Yuke Wang",
+      "Feng Wu",
+      "Zirui Huang",
+      "Shuli Zeng",
+      "Xiang-Yang Li"
+    ],
+    "abstract": "Scheduling precedence-constrained tasks under shared renewable resources is critical to modern computing platforms. It is often modeled as the Resource Investment Problem (RIP) by minimizing the cost of provisioned renewable resources under precedence and timing constraints. Unfortunately, exact mixed-integer programming and constraint programming become impractically slow on large RIP instances, and dynamic updates require schedule revisions under tight latency budgets. To address this, we present iScheduler, a reinforcement-learning-driven iterative scheduling framework for large RIP. Specifically, it formulates RIP solving as a Markov decision process over decomposed subproblems and constructs schedules through sequential process selection. By doing this, the framework accelerates optimization and supports reconfiguration by reusing unchanged process schedules and rescheduling only affected processes. To evaluate this framework, we release L-RIPLIB, an industrial-scale benchmark derived from cloud-platform workloads with 1,000 instances of 2,500-10,000 tasks. Our experiments show that iScheduler attains competitive resource costs while reducing time to feasibility by up to 43$\\times$ against leading solver-backed baselines.",
+    "url": "http://arxiv.org/abs/2602.06064v2",
+    "year": 2026,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 2,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Snowball: A Scalable All-to-All Ising Machine with Dual-Mode Markov Chain Monte Carlo Spin Selection and Asynchronous Spin Updates for Fast Combinatorial Optimization",
+    "authors": [
+      "Seungki Hong",
+      "Kyeongwon Jeong",
+      "Taekwang Jang"
+    ],
+    "abstract": "Ising machines have emerged as accelerators for combinatorial optimization. To enable practical deployment, this work aims to reduce time-to-solution by addressing three challenges: (1) hardware topology, (2) spin selection and update algorithms, and (3) scalable coupling-coefficient precision. Restricted topologies require minor embedding; naive parallel updates can oscillate or stall; and limited precision can preclude feasible mappings or degrade solution quality. This work presents Snowball, a digital, scalable, all-to-all coupled Ising machine that integrates dual-mode Markov chain Monte Carlo spin selection with asynchronous spin updates to promote convergence and reduce time-to-solution. The digital architecture supports wide, configurable coupling precision, unlike many analog realizations at high bit widths. A prototype on an AMD Alveo U250 accelerator card achieves an 8$\\times$ reduction in time-to-solution relative to a state-of-the-art Ising machine on the same benchmark instance.",
+    "url": "http://arxiv.org/abs/2601.21058v1",
+    "year": 2026,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
@@ -792,50 +669,15 @@
     "s2_venue": "arXiv.org"
   },
   {
-    "title": "Unsupervised Diffusion Solver for Combinatorial Optimization via Combinatorial Adjoint Matching",
+    "title": "Smart Ride and Delivery Services with Electric Vehicles: Leveraging Bidirectional Charging for Profit Optimisation",
     "authors": [
-      "Shengyu Feng",
-      "Tarun Suresh",
-      "Yiming Yang"
+      "Jinchun Du",
+      "Bojie Shen",
+      "Muhammad Aamir Cheema",
+      "Adel N. Toosi"
     ],
-    "abstract": "Diffusion-based neural solvers have shown strong promise for combinatorial optimization (CO), but existing methods typically rely on supervised training with large collections of near-optimal solutions. In this work, we extend adjoint-based trajectory optimization methods to discrete combinatorial domains. We formulate diffusion-based CO as a stochastic control problem over Continuous-Time Markov Chains and introduce discrete adjoint dynamics for propagating optimization signals through discrete generative trajectories. Building on this formulation, we propose Combinatorial Adjoint Matching (CAM), an unsupervised training framework for discrete diffusion solvers with structured and low-variance trajectory-level optimization signals. Empirically, CAM consistently outperforms existing unsupervised diffusion baselines and achieves performance competitive with strong supervised diffusion solvers and even traditional solvers across diverse combinatorial optimization problems. Our code is available at https://github.com/Shengyu-Feng/CAM.",
-    "url": "http://arxiv.org/abs/2605.30920v2",
-    "year": 2026,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 2,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Automated Generation of Precedence Graphs in Digital Value Chains for Automotive Production",
-    "authors": [
-      "Cornelius Hake",
-      "Christian Friedrich"
-    ],
-    "abstract": "This study examines the digital value chain in automotive manufacturing, focusing on the identification, software flashing, customization, and commissioning of electronic control units in vehicle networks. A novel precedence graph design is proposed to optimize this process chain using an automated scheduling algorithm, which combines structured data extraction from heterogeneous sources via natural language processing and classification techniques with mixed integer linear programming for efficient graph generation. The results show significant improvements in key metrics. The algorithm reduces the number of production stations equipped with expensive hardware and software to execute digital value chain processes, while also increasing capacity utilization through efficient scheduling and reduced idle time. Task parallelization is optimized, resulting in streamlined workflows and increased throughput. Compared to the traditional scheduling method, the automated approach has reduced preparation time by 50% and reduced scheduling activities, as it now takes two minutes to create the precedence graph. The flexibility of the algorithm's constraints allows for vehicle-specific configurations while maintaining high responsiveness, eliminating backup stations and facilitating the integration of new topologies. Automated scheduling significantly outperforms manual methods in efficiency, functionality, and adaptability.",
-    "url": "http://arxiv.org/abs/2504.19835v2",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 1,
-    "s2_venue": "IEEE International Conference on Emerging Technologies and Factory Automation"
-  },
-  {
-    "title": "Mathematical Programming Models for Exact and Interpretable Formulation of Neural Networks",
-    "authors": [
-      "Masoud Ataei",
-      "Edrin Hasaj",
-      "Jacob Gipp",
-      "Sepideh Forouzi"
-    ],
-    "abstract": "This paper presents a unified mixed-integer programming framework for training sparse and interpretable neural networks. We develop exact formulations for both fully connected and convolutional architectures by modeling nonlinearities such as ReLU activations through binary variables and encoding structural sparsity via filter- and layer-level pruning constraints. The resulting models integrate parameter learning, architecture selection, and structural regularization within a single optimization problem, yielding globally optimal solutions with respect to a composite objective that balances prediction accuracy, weight sparsity, and architectural compactness. The mixed-integer programming formulation accommodates piecewise-linear operations, including max pooling and activation gating, and permits precise enforcement of logic-based or domain-specific constraints. By incorporating considerations of interpretability, sparsity, and verifiability directly into the training process, the proposed framework bridges a range of research areas including explainable artificial intelligence, symbolic reasoning, and formal verification.",
-    "url": "http://arxiv.org/abs/2504.14356v1",
+    "abstract": "With the rising popularity of electric vehicles (EVs), modern service systems, such as ride-hailing delivery services, are increasingly integrating EVs into their operations. Unlike conventional vehicles, EVs often have a shorter driving range, necessitating careful consideration of charging when fulfilling requests. With recent advances in Vehicle-to-Grid (V2G) technology - allowing EVs to also discharge energy back to the grid - new opportunities and complexities emerge. We introduce the Electric Vehicle Orienteering Problem with V2G (EVOP-V2G): a profit-maximization problem where EV drivers must select customer requests or orders while managing when and where to charge or discharge. This involves navigating dynamic electricity prices, charging station selection, and route constraints. We formulate the problem as a Mixed Integer Programming (MIP) model and propose two near-optimal metaheuristic algorithms: one evolutionary (EA) and the other based on large neighborhood search (LNS). Experiments on real-world data show our methods can double driver profits compared to baselines, while maintaining near-optimal performance on small instances and excellent scalability on larger ones. Our work highlights a promising path toward smarter, more profitable EV-based mobility systems that actively support the energy grid.",
+    "url": "http://arxiv.org/abs/2506.20401v2",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
@@ -846,14 +688,18 @@
     "s2_venue": "arXiv.org"
   },
   {
-    "title": "Learning Distributions over Permutations and Rankings with Factorized Representations",
+    "title": "FMIP: Joint Continuous-Integer Flow For Mixed-Integer Linear Programming",
     "authors": [
-      "Daniel Severo",
-      "Brian Karrer",
-      "Niklas Nolte"
+      "Hongpei Li",
+      "Hui Yuan",
+      "Han Zhang",
+      "Jianghao Lin",
+      "Dongdong Ge",
+      "Mengdi Wang",
+      "Yinyu Ye"
     ],
-    "abstract": "Learning distributions over permutations is a fundamental problem in machine learning, with applications in ranking, combinatorial optimization, structured prediction, and data association. Existing methods rely on mixtures of parametric families or neural networks with expensive variational inference procedures. In this work, we propose a novel approach that leverages alternative representations for permutations, including Lehmer codes, Fisher-Yates draws, and Insertion-Vectors. These representations form a bijection with the symmetric group, allowing for unconstrained learning using conventional deep learning techniques, and can represent any probability distribution over permutations. Our approach enables a trade-off between expressivity of the model family and computational requirements. In the least expressive and most computationally efficient case, our method subsumes previous families of well established probabilistic models over permutations, including Mallow's and the Repeated Insertion Model. Experiments indicate our method significantly outperforms current approaches on the jigsaw puzzle benchmark, a common task for permutation learning. However, we argue this benchmark is limited in its ability to assess learning probability distributions, as the target is a delta distribution (i.e., a single correct solution exists). We therefore propose two additional benchmarks: learning cyclic permutations and re-ranking movies based on user preference. We show that our method learns non-trivial distributions even in the least expressive mode, while traditional models fail to even generate valid permutations in this setting.",
-    "url": "http://arxiv.org/abs/2505.24664v1",
+    "abstract": "Mixed-Integer Linear Programming (MILP) is a foundational tool for complex decision-making problems. However, the NP-hard nature of MILP presents a significant computational challenge, motivating the development of machine learning-based heuristic solutions to accelerate downstream solvers. While recent generative models have shown promise in learning powerful heuristics, they suffer from a critical limitation. That is, they model the distribution of only the integer variables and fail to capture the intricate coupling between integer and continuous variables, creating an information bottleneck and ultimately leading to suboptimal solutions. To this end, we propose Joint Continuous-Integer Flow for Mixed-Integer Linear Programming (FMIP), which is the first generative framework that models the joint distribution of both integer and continuous variables for MILP solutions. Built upon the joint modeling paradigm, a holistic guidance mechanism is designed to steer the generative trajectory, actively refining solutions toward optimality and feasibility during the inference process. Extensive experiments on eight standard MILP benchmarks demonstrate the superior performance of FMIP against existing baselines, reducing the primal gap by 41.34% on average. Moreover, we show that FMIP is fully compatible with arbitrary backbone networks and various downstream solvers, making it well-suited for a broad range of real-world MILP applications.",
+    "url": "http://arxiv.org/abs/2507.23390v3",
     "year": 2025,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
@@ -861,26 +707,7 @@
     "is_agent": false,
     "is_co": true,
     "citation_count": 1,
-    "s2_venue": "arXiv.org"
-  },
-  {
-    "title": "Collaborative Last-Mile Delivery: A Multi-Platform Vehicle Routing Problem With En-route Charging",
-    "authors": [
-      "Sumbal Malik",
-      "Majid Khonji",
-      "Khaled Elbassioni",
-      "Jorge Dias"
-    ],
-    "abstract": "The rapid growth of e-commerce and the increasing demand for timely, cost-effective last-mile delivery have increased interest in collaborative logistics. This research introduces a novel collaborative synchronized multi-platform vehicle routing problem with drones and robots (VRP-DR), where a fleet of $\\mathcal{M}$ trucks, $\\mathcal{N}$ drones and $\\mathcal{K}$ robots, cooperatively delivers parcels. Trucks serve as mobile platforms, enabling the launching, retrieving, and en-route charging of drones and robots, thereby addressing critical limitations such as restricted payload capacities, limited range, and battery constraints. The VRP-DR incorporates five realistic features: (1) multi-visit service per trip, (2) multi-trip operations, (3) flexible docking, allowing returns to the same or different trucks (4) cyclic and acyclic operations, enabling return to the same or different nodes; and (5) en-route charging, enabling drones and robots to recharge while being transported on the truck, maximizing operational efficiency by utilizing idle transit time. The VRP-DR is formulated as a mixed-integer linear program (MILP) to minimize both operational costs and makespan. To overcome the computational challenges of solving large-scale instances, a scalable heuristic algorithm, FINDER (Flexible INtegrated Delivery with Energy Recharge), is developed, to provide efficient, near-optimal solutions. Numerical experiments across various instance sizes evaluate the performance of the MILP and heuristic approaches in terms of solution quality and computation time. The results demonstrate significant time savings of the combined delivery mode over the truck-only mode and substantial cost reductions from enabling multi-visits. The study also provides insights into the effects of en-route charging, docking flexibility, drone count, speed, and payload capacity on system performance.",
-    "url": "http://arxiv.org/abs/2505.23584v1",
-    "year": 2025,
-    "venue": "combinatorial_optimization",
-    "source": "arXiv API (18-month window)",
-    "category": "",
-    "is_agent": false,
-    "is_co": true,
-    "citation_count": 1,
-    "s2_venue": "arXiv.org"
+    "s2_venue": "International Conference on Learning Representations"
   },
   {
     "title": "Thermodynamics-Inspired Computing with Oscillatory Neural Networks for Inverse Matrix Computation",
@@ -892,6 +719,191 @@
     "abstract": "We describe a thermodynamic-inspired computing paradigm based on oscillatory neural networks (ONNs). While ONNs have been widely studied as Ising machines for tackling complex combinatorial optimization problems, this work investigates their feasibility in solving linear algebra problems, specifically the inverse matrix. Grounded in thermodynamic principles, we analytically demonstrate that the linear approximation of the coupled Kuramoto oscillator model leads to the inverse matrix solution. Numerical simulations validate the theoretical framework, and we examine the parameter regimes that computation has the highest accuracy.",
     "url": "http://arxiv.org/abs/2507.22544v1",
     "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "ViTSP: A Vision Language Models Guided Framework for Solving Large-Scale Traveling Salesman Problems",
+    "authors": [
+      "Zhuoli Yin",
+      "Yi Ding",
+      "Reem Khir",
+      "Hua Cai"
+    ],
+    "abstract": "Solving the Traveling Salesman Problem (TSP) is NP-hard yet fundamental for a wide range of real-world applications. Classical exact methods face challenges in scaling, and heuristic methods often require domain-specific parameter calibration. While learning-based approaches have shown promise, they suffer from poor generalization and limited scalability due to fixed training data. This work proposes ViTSP, a novel framework that leverages pre-trained vision language models (VLMs) to visually guide the solution process for large-scale TSPs. The VLMs function to identify promising small-scale subproblems from a visualized TSP instance, which are then efficiently optimized using an off-the-shelf solver to improve the global solution. ViTSP bypasses the dedicated model training at the user end while maintaining effectiveness across diverse instances. Experiments on real-world TSP instances ranging from 1k to 88k nodes demonstrate that ViTSP consistently achieves solutions with average optimality gaps of 0.24%, outperforming existing learning-based methods. Under the same runtime budget, it surpasses the best-performing heuristic solver, LKH-3, by reducing its gaps by 3.57% to 100%, particularly on very-large-scale instances with more than 10k nodes. Our framework offers a new perspective in hybridizing pre-trained generative models and operations research solvers in solving combinatorial optimization problems. The framework holds potential for integration into more complex real-world logistics systems. The code is available at https://github.itap.purdue.edu/uSMART/ViTSP_ICLR2026.",
+    "url": "http://arxiv.org/abs/2509.23465v2",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "RS-ORT: A Reduced-Space Branch-and-Bound Algorithm for Optimal Regression Trees",
+    "authors": [
+      "Cristobal Heredia",
+      "Pedro Chumpitaz-Flores",
+      "Kaixun Hua"
+    ],
+    "abstract": "Mixed-integer programming (MIP) has emerged as a powerful framework for learning optimal decision trees. Yet, existing MIP approaches for regression tasks are either limited to purely binary features or become computationally intractable when continuous, large-scale data are involved. Naively binarizing continuous features sacrifices global optimality and often yields needlessly deep trees. We recast the optimal regression-tree training as a two-stage optimization problem and propose Reduced-Space Optimal Regression Trees (RS-ORT) - a specialized branch-and-bound (BB) algorithm that branches exclusively on tree-structural variables. This design guarantees the algorithm's convergence and its independence from the number of training samples. Leveraging the model's structure, we introduce several bound tightening techniques - closed-form leaf prediction, empirical threshold discretization, and exact depth-1 subtree parsing - that combine with decomposable upper and lower bounding strategies to accelerate the training. The BB node-wise decomposition enables trivial parallel execution, further alleviating the computational intractability even for million-size datasets. Based on the empirical studies on several regression benchmarks containing both binary and continuous features, RS-ORT also delivers superior training and testing performance than state-of-the-art methods. Notably, on datasets with up to 2,000,000 samples with continuous features, RS-ORT can obtain guaranteed training performance with a simpler tree structure and a better generalization ability in four hours.",
+    "url": "http://arxiv.org/abs/2510.23901v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "A Scalable Global Optimization Algorithm For Constrained Clustering",
+    "authors": [
+      "Pedro Chumpitaz-Flores",
+      "My Duong",
+      "Cristobal Heredia",
+      "Kaixun Hua"
+    ],
+    "abstract": "Constrained clustering leverages limited domain knowledge to improve clustering performance and interpretability, but incorporating pairwise must-link and cannot-link constraints is an NP-hard challenge, making global optimization intractable. Existing mixed-integer optimization methods are confined to small-scale datasets, limiting their utility. We propose Sample-Driven Constrained Group-Based Branch-and-Bound (SDC-GBB), a decomposable branch-and-bound (BB) framework that collapses must-linked samples into centroid-based pseudo-samples and prunes cannot-link through geometric rules, while preserving convergence and guaranteeing global optimality. By integrating grouped-sample Lagrangian decomposition and geometric elimination rules for efficient lower and upper bounds, the algorithm attains highly scalable pairwise k-Means constrained clustering via parallelism. Experimental results show that our approach handles datasets with 200,000 samples with cannot-link constraints and 1,500,000 samples with must-link constraints, which is 200 - 1500 times larger than the current state-of-the-art under comparable constraint settings, while reaching an optimality gap of less than 3%. In providing deterministic global guarantees, our method also avoids the search failures that off-the-shelf heuristics often encounter on large datasets.",
+    "url": "http://arxiv.org/abs/2510.22519v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Graph-Coarsening Approach for the Capacitated Vehicle Routing Problem with Time Windows",
+    "authors": [
+      "Mustafa Mert Özyılmaz"
+    ],
+    "abstract": "The Capacitated Vehicle Routing Problem with Time Windows (CVRPTW) is a fundamental NP-hard optimization problem in logistics. Solving large-scale instances remains computationally challenging for exact solvers. This paper introduces a multilevel graph coarsening and refinement strategy that aggregates customers into meta-nodes based on a spatio-temporal distance metric. The reduced problem is solved using both classical heuristics and quantum annealing hardware, then expanded back into the original space with arrival times recomputed and constraint violations recorded. Comprehensive experiments on Solomon benchmarks demonstrate that our method significantly reduces computation time while preserving solution quality for classical heuristics. For quantum solvers, experiments across all 56 Solomon instances at $N=5$ and $N=10$ customers show that coarsening consistently reduces computation time and, on clustered (C-type) instances, simultaneously reduces vehicle count and route duration with no feasibility loss. Coarsening effectiveness is strongly instance-structure dependent: C-type instances achieve %100 post-coarsening feasibility with measurable quality improvements, while narrow-window random (R-type) instances present structural constraints that limit achievable coarsening depth.",
+    "url": "http://arxiv.org/abs/2510.22329v2",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Differentially Private High-dimensional Variable Selection via Integer Programming",
+    "authors": [
+      "Petros Prastakos",
+      "Kayhan Behdin",
+      "Rahul Mazumder"
+    ],
+    "abstract": "Sparse variable selection improves interpretability and generalization in high-dimensional learning by selecting a small subset of informative features. Recent advances in Mixed Integer Programming (MIP) have enabled solving large-scale non-private sparse regression - known as Best Subset Selection (BSS) - with millions of variables in minutes. However, extending these algorithmic advances to the setting of Differential Privacy (DP) has remained largely unexplored. In this paper, we introduce two new pure differentially private estimators for sparse variable selection, levering modern MIP techniques. Our framework is general and applies broadly to problems like sparse regression or classification, and we provide theoretical support recovery guarantees in the case of BSS. Inspired by the exponential mechanism, we develop structured sampling procedures that efficiently explore the non-convex objective landscape, avoiding the exhaustive combinatorial search in the exponential mechanism. We complement our theoretical findings with extensive numerical experiments, using both least squares and hinge loss for our objective function, and demonstrate that our methods achieve state-of-the-art empirical support recovery, outperforming competing algorithms in settings with up to $p=10^4$.",
+    "url": "http://arxiv.org/abs/2510.22062v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "Neural Information Processing Systems"
+  },
+  {
+    "title": "Closing the Generalization Gap in Parameter-efficient Federated Edge Learning",
+    "authors": [
+      "Xinnong Du",
+      "Zhonghao Lyu",
+      "Xiaowen Cao",
+      "Chunyang Wen",
+      "Shuguang Cui",
+      "Jie Xu"
+    ],
+    "abstract": "Federated edge learning (FEEL) provides a promising foundation for edge artificial intelligence (AI) by enabling collaborative model training while preserving data privacy. However, limited and heterogeneous local datasets, as well as resource-constrained deployment, severely degrade both model generalization and resource utilization, leading to a compromised learning performance. Therefore, we propose a parameter-efficient FEEL framework that jointly leverages model pruning and client selection to tackle such challenges. First, we derive an information-theoretic generalization statement that characterizes the discrepancy between training and testing function losses and embed it into the convergence analysis. It reveals that a larger local generalization statement can undermine the global convergence. Then, we formulate a generalization-aware average squared gradient norm bound minimization problem, by jointly optimizing the pruning ratios, client selection, and communication-computation resources under energy and delay constraints. Despite its non-convexity, the resulting mixed-integer problem is efficiently solved via an alternating optimization algorithm. Extensive experiments demonstrate that the proposed design achieves superior learning performance than state-of-the-art baselines, validating the effectiveness of coupling generalization-aware analysis with system-level optimization for efficient FEEL.",
+    "url": "http://arxiv.org/abs/2511.23282v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "IEEE Transactions on Communications"
+  },
+  {
+    "title": "Dynamic Stratified Contrastive Learning with Upstream Augmentation for MILP Branching",
+    "authors": [
+      "Tongkai Lu",
+      "Shuai Ma",
+      "Chongyang Tao"
+    ],
+    "abstract": "Mixed Integer Linear Programming (MILP) is a fundamental class of NP-hard problems that has garnered significant attention from both academia and industry. The Branch-and-Bound (B\\&B) method is the dominant approach for solving MILPs and the branching plays an important role in B\\&B methods. Neural-based learning frameworks have recently been developed to enhance branching policies and the efficiency of solving MILPs. However, these methods still struggle with semantic variation across depths, the scarcity of upstream nodes, and the costly collection of strong branching samples. To address these issues, we propose \\ours, a Dynamic \\underline{\\textbf{S}}tratified \\underline{\\textbf{C}}ontrastive Training Framework for \\underline{\\textbf{MILP}} Branching. It groups branch-and-bound nodes based on their feature distributions and trains a GCNN-based discriminative model to progressively separate nodes across groups, learning finer-grained node representations throughout the tree. To address data scarcity and imbalance at upstream nodes, we introduce an upstream-augmented MILP derivation procedure that generates both theoretically equivalent and perturbed instances. \\ours~effectively models subtle semantic differences between nodes, significantly enhancing branching accuracy and solving efficiency, particularly for upstream nodes. Extensive experiments on standard MILP benchmarks demonstrate that our method enhances branching accuracy, reduces solving time, and generalizes effectively to unseen instances.",
+    "url": "http://arxiv.org/abs/2511.21107v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Constraint programming model and biased random-key genetic algorithm for the single-machine coupled task scheduling problem with exact delays to minimize the makespan",
+    "authors": [
+      "Vítor A. Barbosa",
+      "Rafael A. Melo"
+    ],
+    "abstract": "We consider the strongly NP-hard single-machine coupled task scheduling problem with exact delays to minimize the makespan. In this problem, a set of jobs has to be scheduled, each composed of two tasks interspersed by an exact delay. Given that no preemption is allowed, the goal consists of minimizing the completion time of the last scheduled task. We model the problem using constraint programming (CP) and propose a biased random-key genetic algorithm (BRKGA). Our CP model applies well-established global constraints. Our BRKGA combines some successful components in the literature: an initial solution generator, periodical restarts and shakes, and a local search algorithm. Furthermore, the BRKGA's decoder is focused on efficiency rather than optimality, which accelerates the solution space exploration. Computational experiments on a benchmark set containing instances with up to 100 jobs (200 tasks) indicate that the proposed BRKGA can efficiently explore the problem solution space, providing high-quality approximate solutions within low computational times. It can also provide better solutions than the CP model under the same computational settings, i.e., three minutes of time limit and a single thread. The CP model, when offered a longer running time of 3600 seconds and multiple threads, significantly improved the results, reaching the current best-known solution for 90.56% of these instances. Finally, our experiments highlight the importance of the shake and local search components in the BRKGA, whose combination significantly improves the results of a standard BRKGA.",
+    "url": "http://arxiv.org/abs/2512.23150v1",
+    "year": 2025,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "Score-based Metropolis-Hastings for Fractional Langevin Algorithms",
+    "authors": [
+      "Ahmed Aloui",
+      "Junyi Liao",
+      "Ali Hasan",
+      "Jose Blanchet",
+      "Vahid Tarokh"
+    ],
+    "abstract": "Sampling from heavy-tailed and multimodal distributions is challenging when neither the target density nor the proposal density can be evaluated, as in $α$-stable Lévy-driven fractional Langevin algorithms. While the target distribution can be estimated from data via score-based or energy-based models, the $α$-stable proposal density and its score are generally unavailable, rendering classical density-based Metropolis--Hastings (MH) corrections impractical. Consequently, existing fractional Langevin methods operate in an unadjusted regime and can exhibit substantial finite-time errors and poor empirical control of tail behavior. We introduce the Metropolis-Adjusted Fractional Langevin Algorithm (MAFLA), an MH-inspired, fully score-based correction mechanism. MAFLA employs designed proxies for fractional proposal score gradients under isotropic symmetric $α$-stable noise and learns an acceptance function via Score Balance Matching. We empirically illustrate the strong performance of MAFLA on a series of tasks including combinatorial optimization problems where the method significantly improves finite time sampling accuracy over unadjusted fractional Langevin dynamics.",
+    "url": "http://arxiv.org/abs/2602.00835v1",
+    "year": 2026,
+    "venue": "combinatorial_optimization",
+    "source": "arXiv API (18-month window)",
+    "category": "",
+    "is_agent": false,
+    "is_co": true,
+    "citation_count": 1,
+    "s2_venue": "arXiv.org"
+  },
+  {
+    "title": "EGAM: Extended Graph Attention Model for Solving Routing Problems",
+    "authors": [
+      "Licheng Wang",
+      "Yuzi Yan",
+      "Mingtao Huang",
+      "Yuan Shen"
+    ],
+    "abstract": "Neural combinatorial optimization (NCO) solvers, implemented with graph neural networks (GNNs), have introduced new approaches for solving routing problems. Trained with reinforcement learning (RL), the state-of-the-art graph attention model (GAM) achieves near-optimal solutions without requiring expert knowledge or labeled data. In this work, we generalize the existing graph attention mechanism and propose the extended graph attention model (EGAM). Our model utilizes multi-head dot-product attention to update both node and edge embeddings, addressing the limitations of the conventional GAM, which considers only node features. We employ an autoregressive encoder-decoder architecture and train it with policy gradient algorithms that incorporate a specially designed baseline. Experiments show that EGAM matches or outperforms existing methods across various routing problems. Notably, the proposed model demonstrates exceptional performance on highly constrained problems, highlighting its efficiency in handling complex graph structures.",
+    "url": "http://arxiv.org/abs/2601.21281v1",
+    "year": 2026,
     "venue": "combinatorial_optimization",
     "source": "arXiv API (18-month window)",
     "category": "",
